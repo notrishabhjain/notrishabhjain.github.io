@@ -26,7 +26,7 @@
     "Scrum Master",
     "Blockchain Architect"
   ],
-  "defaultTitle": "Project Manager",
+  "defaultTitle": "Applied AI Project Manager",
   "summary": {
     "_how": "The summary is built only from these broad lines, never from individual achievements. Each line carries tags; the app picks the ones that best fit the JD's skills that your record backs up.",
     "identity": [
@@ -1505,7 +1505,35 @@
     "Figma",
     "GitHub",
     "workflow and data modelling",
-    "Claude for delivery work"
+    "Claude for delivery work",
+    "AI delivery lifecycle",
+    "problem framing",
+    "evaluation against human baselines",
+    "golden datasets",
+    "human-in-the-loop guardrails",
+    "AI vendor procurement",
+    "staged rollout",
+    "Claude",
+    "planning and scheduling",
+    "scope and change control",
+    "risk and dependency management",
+    "budgeting and P&L",
+    "steering committees",
+    "status reporting",
+    "escalation",
+    "release management",
+    "VAPT and SAST",
+    "external security audits",
+    "process re-engineering",
+    "GitHub Actions",
+    "AI evaluation",
+    "retrieval-augmented generation",
+    "open models on government GPU infrastructure",
+    "AI product management",
+    "duplicate detection",
+    "document intelligence",
+    "shadow-mode rollout",
+    "requests for quotation"
   ],
   "domainPairs": [
     {
