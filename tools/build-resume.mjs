@@ -48,7 +48,8 @@ const tpl = readFileSync(join(root, 'about/index.html'), 'utf8');
 const headStart = tpl.slice(0, tpl.indexOf('<title>'));
 const afterMeta = tpl.slice(tpl.indexOf('<link rel="preload"'), tpl.indexOf('<main id="main">') + '<main id="main">'.length)
   .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n?/g, '')
-  .replace(/ aria-current="page"/g, '');
+  .replace(/ aria-current="page"/g, '')
+  .replace('<li class="menu-res"><a href="/resume/">', '<li class="menu-res"><a href="/resume/" aria-current="page">');
 const tail = tpl.slice(tpl.indexOf('</main><footer'));
 
 const url = `${SITE}/resume/`;

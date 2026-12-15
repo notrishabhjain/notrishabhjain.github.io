@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Rishabh Jain",
-    "label": "AI & Technical Project Manager",
+    "label": "Applied AI Project Manager",
     "tagline": "Engineer turned project manager: 11+ years from production code to national programmes, leading AI and digital platforms for government and global enterprise.",
-    "headline": "AI & Technical Project Manager  |  Government and enterprise platforms  |  AI delivery and governance",
+    "headline": "Applied AI Project Manager  |  Government and enterprise platforms  |  AI delivery and evaluation",
     "email": "rishabh.jain@outlook.in",
     "url": "https://notrishabhjain.github.io/",
-    "summary": "AI and technical project manager with 11+ years in IT: software engineering first, then government consulting, now project and programme management. Leads AI and digital platforms for government and global enterprise end to end: problem framing, data, vendors and procurement, evaluation against human baselines, governance and go-live, while owning scope, schedule, budget, risk and people. AI work spans support-ticket routing in production, machine translation and automated website scoring in live use, and an advisory AI layer for a national certification platform in procurement. Open to AI and technical project and programme manager roles.",
+    "summary": "AI and technical project manager with 11+ years in IT: software engineering first, then government consulting, now project and programme management. Leads AI and digital platforms for government and global enterprise end to end: problem framing, data, vendors and procurement, evaluation against human baselines, governance and go-live, while owning scope, schedule, budget, risk and people. AI work spans an AI examination layer for a statutory commission and an AI representation platform for a national tax council (both built and being validated), support-ticket routing in production, machine translation and automated website scoring in live use, and an AI phase for a national certification platform in procurement. Open to AI and technical project and programme manager roles.",
     "location": {
       "city": "New Delhi",
       "countryCode": "IN",
@@ -34,13 +34,15 @@
       "client": "Central government digital-governance agency",
       "startDate": "2026-01",
       "highlights": [
-        "Accountable end to end for two concurrent national government platforms, from the first requirement through procurement, build, security and go-live into live operations: scope, schedule, budget, risk, vendors and releases, with teams of eight and ten.",
+        "Accountable end to end for concurrent national government platforms and their AI layers, from the first requirement through procurement, build, security and go-live into live operations: scope, schedule, budget, risk, vendors and releases, with teams of eight and ten.",
         "Took a statutory commission's case-management platform live in about a month, against a date fixed in law and across four organisations with no reporting line, by cutting the plan from five sprints to two and running the modules in parallel.",
         "Replaced the commission's spreadsheet with an auditable, role-based workflow sized for ten times its launch volume; daily case intake rose about twentyfold, and the platform now carries the caseload from the commission's national, online-only call for submissions.",
         "Led a multi-crore national clean-energy certification platform from the first client meeting to its public launch by the Union Minister, defining a first-of-its-kind process and baselining about 250 features across 11 modules before sprint one; it is now the national route to certification and compliance.",
         "Run both platforms in live operations: officer onboarding, data loads, release sign-off and change control (the first workflow change took about three days), with weekly steering, director-level reviews and a defined escalation path.",
         "Took both platforms through external security audits before launch; on the certification platform an internal review closed over 90% of findings first, so the audit needed one short round of fixes.",
-        "Scoped the Phase 2 AI layer for both as advisory only, with a named officer accountable for every decision; one is approved and in procurement."
+        "Led a statutory commission’s AI examination layer with the agency’s AI engineers: AI separates each demand in the commission’s submissions, groups duplicates and flags non-actionable items without deleting them, on government GPU infrastructure; now in validation with the commission’s directors, whose judgment is turned into rules.",
+        "Led an AI-assisted representation platform for a national tax council, reusing the commission’s engine: AI separates the issues in each letter and finds where the council discussed them before, with the passage, across a five-level officer workflow; evaluated field by field against the council’s own model on 56 representations, including where it was behind.",
+        "Wrote the Phase 2 AI scope and request for quotation for the certification platform: six modules, acceptance against a golden dataset of decided cases, and shadow mode first; approved and in procurement."
       ]
     },
     {
@@ -223,7 +225,7 @@
   "meta": {
     "canonical": "https://notrishabhjain.github.io/resume.json",
     "version": "1.0.0",
-    "lastModified": "2026-11-23",
+    "lastModified": "2026-12-15",
     "note": "Client and programme names are generic on purpose. No phone number is published; contact by email or LinkedIn."
   }
 }

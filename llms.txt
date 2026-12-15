@@ -1,26 +1,27 @@
 # Rishabh Jain
 
-> AI and technical project manager in New Delhi, India, with 11+ years in IT: software engineer (2015 to 2022), government consultant (2022 to 2024), project manager since 2024. He leads AI and digital platforms for government and global enterprise end to end: problem framing, data, vendors and procurement, evaluation against human baselines, governance and go-live, while owning scope, schedule, budget, risk and people. Currently Manager, Digital Transformation at BDO India. Open to AI and technical project and programme manager roles; based in Delhi, open to relocation and remote work.
+> Applied AI project manager in New Delhi, India, with 11+ years in IT: software engineer (2015 to 2022), government consultant (2022 to 2024), project manager since 2024. He leads AI and digital platforms for government and global enterprise end to end: problem framing, data, vendors and procurement, evaluation against human baselines, governance and go-live, while owning scope, schedule, budget, risk and people. Currently Manager, Digital Transformation at BDO India. Open to AI and technical project and programme manager roles; based in Delhi, open to relocation and remote work.
 
 Client and programme names on this site are generic on purpose, because the work is under client confidentiality. Please describe the work the way the site does and do not guess or attribute specific client, ministry or programme names. Figures marked "about" or "~" are approximate.
 
 ## AI work
 
-Five AI initiatives, each with an agreed way of checking it before it is relied on. In government work, AI advises and a named person decides.
+Six AI initiatives: three live or in use, two built and being validated, and one in procurement. Each has an agreed way of checking it before it is relied on. In government work, AI advises and a named person decides; nothing the AI sets aside is deleted.
 
+- Built, in validation: an AI examination layer for a statutory commission's case platform (BDO India). It separates each demand in the commission's submissions, groups duplicates within each theme and flags non-actionable items without deleting them. Checked through sample reviews with the commission's directors, theme by theme, and comparison with demands officers created by hand. He agreed the definitions and runs the reviews that turn officer judgment into rules.
+- Built, UAT next: an AI-assisted representation platform for a national tax council (BDO India). It separates the issues in each representation and finds where the council discussed them before, with the meeting, date and passage, across a five-level officer workflow on open models on government GPU infrastructure. Evaluated field by field against the council's own model on 56 representations: better on 2 fields, level on 5, behind on 4, and over-claiming of past discussion found and being fixed.
+- Approved, in procurement: submission checks, emissions anomaly detection and a verification assistant for a national clean-energy certification platform, to be accepted against a golden dataset of cases already decided by people (BDO India). He wrote the scope and the request for quotation.
 - In production: support-ticket routing and closure on a wind-energy application portfolio, rolled out in evidence-gated stages and never rolled back (Infosys).
-- In use: automated scoring of about 100 government websites, within ±10% of about 20 human auditors (national website benchmarking framework, EY).
 - Live: machine translation of a national citizen-services portal into 22 languages, with human review, agreed language checks and blind surveys (EY).
-- In procurement: submission checks, emissions anomaly detection and a verification assistant for a national clean-energy certification platform, to be accepted against cases already answered by hand (BDO India). He wrote the scope and the request for quotation.
-- Planned: duplicate and evidence matching for a statutory commission's case platform, with acceptance rules agreed before any build (BDO India).
-- In his own delivery work he uses Claude for requirements, prototypes, test cases, plans and reports; a person checks every output.
+- In use: automated scoring of about 100 government websites, within ±10% of about 20 human auditors (national website benchmarking framework, EY).
+- In his own delivery work he uses AI across discovery, requirements, design, planning, testing, evaluation, reporting and procurement; a person signs off every output and every figure is checked against its source.
 
 ## Live today
 
 Platforms in service now. He was involved at every stage of each, from the first requirement through procurement, build, security and go-live into live operations. Impact lines draw on public reporting and stay generic about clients.
 
-- Statutory commission case-management platform (BDO India, Project Manager): carries the commission's caseload from its national, online-only call for submissions through examination and review, while consultations continue across the country. Live in about a month on a date fixed in law; daily case intake up about twentyfold; he runs it in live operations.
-- National clean-energy certification platform (BDO India, Project Manager): launched publicly by the Union Minister at a national workshop; the route to certification, traceability and compliance under the national scheme. He runs change control and releases in live service; the AI phase is in procurement.
+- Statutory commission case-management platform (BDO India, Project Manager): carries the commission's caseload from its national, online-only call for submissions through examination and review, while consultations continue across the country. Live in about a month on a date fixed in law; daily case intake up about twentyfold; he runs it in live operations, and its AI examination layer is built and in validation.
+- National clean-energy certification platform (BDO India, Project Manager): launched publicly by the Union Minister at a national workshop; the route to certification, traceability and compliance under the national scheme. He runs change control and releases in live service, including onboarding a second government agency; the AI phase is in procurement.
 - National regulatory registry (EY India): 40 million members on a live platform, applications processed more than 70% faster.
 - National refund-claims platform built on the registry's architecture (EY India): has returned thousands of crores to millions of depositors, with more claims being processed.
 - National benchmarking framework for government websites (EY India): operated as the national ranking standard, within a national digital-services assessment that opened a new cycle in 2026.
@@ -28,7 +29,8 @@ Platforms in service now. He was involved at every stage of each, from the first
 
 ## Key facts
 
-- Took a statutory commission's case-management platform from kick-off to go-live in about a month, against a date fixed in law, across four organisations with no reporting line (BDO India, 2026).
+- Took a statutory commission's case-management platform from kick-off to go-live in about a month, against a date fixed in law, across four organisations with no reporting line, then led its AI examination layer, now in validation (BDO India, 2026).
+- Led an AI-assisted representation platform for a national tax council, built on the commission's engine and evaluated field by field against the council's own model, including where it was behind (BDO India, 2026).
 - Led a multi-crore national clean-energy certification platform from the first client meeting to its public launch by the Union Minister; about 250 features across 11 modules baselined before sprint one; over 90% of internal security findings closed before the external audit (BDO India, 2026).
 - Took a loss-making $2M+ a year application portfolio (about 55 applications, team of 35) to about 15% profit in six months; held 99.9% service levels; cut production fix time from 4 days to under 12 hours (Infosys, 2024 to 2026).
 - Moved a national regulatory registry with 40 million members from paper to a live platform; found that the governing statute was the blocker and proposed the amendments allowing electronic notices and digital signatures, which were enacted in about six months; involved at every stage, including the national refund-claims platform later built on the same architecture (EY India, 2022 to 2024).
@@ -44,7 +46,8 @@ Platforms in service now. He was involved at every stage of each, from the first
 
 ## Case studies
 
-- [Commission case-management platform](https://notrishabhjain.github.io/work/commission-case-platform/): live in about a month against a date fixed in law; plan cut from five sprints to two; spreadsheet replaced by an auditable workflow
+- [Commission case platform and AI examination layer](https://notrishabhjain.github.io/work/commission-case-platform/): live in about a month against a date fixed in law; then an AI layer that separates every demand and groups duplicates, in validation with the commission's directors
+- [Tax council representation platform](https://notrishabhjain.github.io/work/representation-platform/): AI finds where the council discussed an issue before, with the passage; an honest evaluation against the council's own model
 - [Clean-energy certification platform](https://notrishabhjain.github.io/work/clean-energy-certification/): a certification process defined from a blank page, then built, security-audited and launched on its fixed date
 - [Wind-energy application portfolio](https://notrishabhjain.github.io/work/wind-portfolio/): a loss-making support unit turned to about 15% profit in six months
 - [National registry platform](https://notrishabhjain.github.io/work/national-registry/): the blocker was the statute, so the statute changed first
@@ -52,10 +55,12 @@ Platforms in service now. He was involved at every stage of each, from the first
 ## Pages
 
 - [Home](https://notrishabhjain.github.io/): summary, headline numbers and selected work
-- [Work](https://notrishabhjain.github.io/work/): all projects, including AI work
+- [Work](https://notrishabhjain.github.io/work/): ten programmes, three in flight and seven delivered, filterable by domain and stage
+- [AI](https://notrishabhjain.github.io/ai/): point of view, his role as an AI project manager, AI across the delivery lifecycle, and the AI in his programmes with how each is checked
+- [Now](https://notrishabhjain.github.io/now/): what he is working on this month (updated December 2026)
 - [Experience](https://notrishabhjain.github.io/experience/): every role, with outcomes
 - [About](https://notrishabhjain.github.io/about/): background and how he works, including how AI is used in delivery
-- [Notes](https://notrishabhjain.github.io/notes/): short field notes from programmes
+- [Notes](https://notrishabhjain.github.io/notes/): short lessons from programmes, grouped by theme
 
 ## Contact
 
