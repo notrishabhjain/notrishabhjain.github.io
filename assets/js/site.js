@@ -6,7 +6,9 @@
   var raf = window.requestAnimationFrame || function (f) { return setTimeout(f, 16); };
 
   /* theme */
-  try { var saved = localStorage.getItem('rj-theme'); if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved); } catch (e) {}
+  /* light is the default; dark only when the visitor has chosen it */
+  var saved = null; try { saved = localStorage.getItem('rj-theme'); } catch (e) {}
+  root.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
   function isDark() {
     var t = root.getAttribute('data-theme');
     if (t) return t === 'dark';

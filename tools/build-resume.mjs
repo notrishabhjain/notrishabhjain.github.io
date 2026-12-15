@@ -99,7 +99,7 @@ const head = [
   `<title>${esc(title)}</title>`,
   `<meta name="description" content="${esc(desc)}">`,
   '<meta name="robots" content="index,follow,max-image-preview:large">',
-  '<meta name="theme-color" content="#0E1112">',
+  '<meta name="theme-color" content="#F7F7F5">',
   `<link rel="canonical" href="${url}">`,
   '<link rel="icon" href="/favicon.png">',
   '<link rel="alternate" type="application/json" href="/resume.json" title="JSON Resume">',
