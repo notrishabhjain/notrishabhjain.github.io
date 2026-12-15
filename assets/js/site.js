@@ -142,16 +142,34 @@
     show(0);
   });
 
-  /* work filters */
-  var fbs = [].slice.call(d.querySelectorAll('.filters button'));
+  /* work filters: two facets (domain, stage), combined; without JS every card shows */
+  var facets = [].slice.call(d.querySelectorAll('.filters[data-facet]'));
+  var legacy = facets.length ? [] : [].slice.call(d.querySelectorAll('.filters'));
+  if (legacy.length) legacy.forEach(function (g) { g.setAttribute('data-facet', 'tags'); facets.push(g); });
   var cards = [].slice.call(d.querySelectorAll('[data-tags]'));
-  fbs.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var f = b.getAttribute('data-f');
-      fbs.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-      cards.forEach(function (c) {
-        var ok = f === 'all' || (' ' + c.getAttribute('data-tags') + ' ').indexOf(' ' + f + ' ') > -1;
-        c.hidden = !ok;
+  var groups = [].slice.call(d.querySelectorAll('[data-grp]'));
+  var noMatch = d.querySelector('.no-match');
+  var picked = {};
+  function has(c, attr, f) { return f === 'all' || (' ' + (c.getAttribute('data-' + attr) || '') + ' ').indexOf(' ' + f + ' ') > -1; }
+  function applyFilters() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = true;
+      for (var k in picked) { if (!has(c, k, picked[k])) ok = false; }
+      c.hidden = !ok; if (ok) shown++;
+    });
+    groups.forEach(function (g) { g.hidden = !g.querySelector('[data-tags]:not([hidden])'); });
+    if (noMatch) noMatch.hidden = shown > 0;
+  }
+  facets.forEach(function (g) {
+    var key = g.getAttribute('data-facet');
+    var bs = [].slice.call(g.querySelectorAll('button'));
+    picked[key] = 'all';
+    bs.forEach(function (b) {
+      b.addEventListener('click', function () {
+        picked[key] = b.getAttribute('data-f');
+        bs.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        applyFilters();
       });
     });
   });

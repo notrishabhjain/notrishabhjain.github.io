@@ -702,22 +702,58 @@
       ]
     },
     {
-      "id": "bdo-ai-scope",
+      "id": "bdo-commission-ai",
       "role": "bdo",
       "strength": 9,
       "src": "site",
-      "text": "Scoped the Phase 2 AI layer for both platforms as advisory only, with a named officer approving every important decision and every AI claim pointing to its source document; one is approved and in procurement.",
-      "core": "scope :: the Phase 2 AI layer for both platforms",
+      "text": "Led a statutory commission's AI examination layer with the agency's AI engineers: it separates each demand in the commission's submissions, groups duplicates and flags non-actionable items without deleting them, and is now in validation with the commission's directors.",
+      "core": "lead|direct :: a statutory commission's AI examination layer with the agency's AI engineers",
       "parts": [
-        "scope :: as advisory only, with a named officer approving every important decision #AI governance",
-        "list :: duplicate detection, anomaly detection and evidence matching #Machine learning #Natural language processing",
-        "coda :: one is approved and in procurement #Procurement #RFQ"
+        "list :: separating each demand in the submissions, grouping duplicates and flagging non-actionable items without deleting them #Natural language processing #Machine learning",
+        "coda :: it is now in validation with the commission's directors, whose judgment is turned into rules #AI governance"
       ],
       "tags": [
         "Artificial intelligence",
         "AI product management",
         "AI governance",
-        "Product roadmap",
+        "Requirements analysis"
+      ]
+    },
+    {
+      "id": "bdo-council-ai",
+      "role": "bdo",
+      "strength": 9,
+      "src": "site",
+      "text": "Led an AI-assisted representation platform for a national tax council, reusing the commission's engine, and evaluated it field by field against the council's own model on 56 representations, including the fields where it was behind.",
+      "core": "lead|direct :: an AI-assisted representation platform for a national tax council",
+      "parts": [
+        "method :: reuse :: the commission's engine #Artificial intelligence",
+        "and :: evaluate :: it field by field against the council's own model on 56 representations #AI governance",
+        "coda :: the results included the fields where it was behind"
+      ],
+      "tags": [
+        "Artificial intelligence",
+        "AI product management",
+        "AI governance",
+        "Product roadmap"
+      ]
+    },
+    {
+      "id": "bdo-cert-ai-rfq",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Wrote the Phase 2 AI scope and request for quotation for the certification platform: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first; approved and in procurement.",
+      "core": "write :: the Phase 2 AI scope and request for quotation for the certification platform",
+      "parts": [
+        "list :: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first #AI governance",
+        "coda :: approved and in procurement #Procurement #RFQ"
+      ],
+      "tags": [
+        "Artificial intelligence",
+        "AI product management",
+        "AI governance",
         "Requirements analysis"
       ]
     },
@@ -747,8 +783,8 @@
       "strength": 8,
       "src": "site",
       "patterns": "OC",
-      "text": "Owned delivery of two concurrent national government platforms, each with its own client ministry, agencies and fixed date, managing scope, schedule, budget and risk with a team of eight.",
-      "core": "own :: delivery of two concurrent national government platforms, each with its own client ministry, agencies and fixed date",
+      "text": "Owned delivery of concurrent national government platforms, each with its own client ministry, agencies and fixed date, managing scope, schedule, budget and risk with a team of eight.",
+      "core": "own :: delivery of concurrent national government platforms, each with its own client ministry, agencies and fixed date",
       "parts": [
         "then! :: manage :: scope, schedule, budget and risk with a team of eight #Scope management #Scheduling #Budget management #Risk management #Team leadership"
       ],
