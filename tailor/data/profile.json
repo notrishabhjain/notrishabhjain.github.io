@@ -706,11 +706,11 @@
       "role": "bdo",
       "strength": 9,
       "src": "site",
-      "text": "Led a statutory commission's AI examination layer with the agency's AI engineers: it separates each demand in the commission's submissions, groups duplicates and flags non-actionable items without deleting them, and is now in validation with the commission's directors.",
+      "text": "Led a statutory commission's AI examination layer with the agency's AI engineers: it separates each demand in the commission's submissions, groups duplicates and flags non-actionable items without deleting them, with results reviewed theme by theme with the commission's directors.",
       "core": "lead|direct :: a statutory commission's AI examination layer with the agency's AI engineers",
       "parts": [
         "list :: separating each demand in the submissions, grouping duplicates and flagging non-actionable items without deleting them #Natural language processing #Machine learning",
-        "coda :: it is now in validation with the commission's directors, whose judgment is turned into rules #AI governance"
+        "coda :: results were reviewed theme by theme with the commission's directors #AI governance"
       ],
       "tags": [
         "Artificial intelligence",
@@ -744,11 +744,11 @@
       "strength": 7,
       "src": "site",
       "patterns": "OC",
-      "text": "Wrote the Phase 2 AI scope and request for quotation for the certification platform: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first; approved and in procurement.",
+      "text": "Wrote the Phase 2 AI scope and request for quotation for the certification platform: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first; approved for procurement.",
       "core": "write :: the Phase 2 AI scope and request for quotation for the certification platform",
       "parts": [
         "list :: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first #AI governance",
-        "coda :: approved and in procurement #Procurement #RFQ"
+        "coda :: approved for procurement #Procurement #RFQ"
       ],
       "tags": [
         "Artificial intelligence",
