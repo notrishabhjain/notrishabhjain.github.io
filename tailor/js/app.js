@@ -219,6 +219,21 @@ function saveOverrides() {
   else store.del('ov.' + S.hash);
 }
 
+// One click back to an empty start. Edits saved for earlier JDs stay, keyed to that JD.
+function clearJD() {
+  $('#jdInput').value = '';
+  store.del('lastJD');
+  S.jd = S.match = S.resume = S.docx = S.ats = S.hash = null;
+  S.overrides = {}; S.focus = null;
+  showRead(false);
+  $('#matchBody').innerHTML = '<p class="empty">Analyse a job description to see which of its skills your profile can back up.</p>';
+  $('#resumeBody').innerHTML = '<p class="empty">The tailored resume appears here.</p>';
+  for (const id of ['#docxBtn', '#printBtn', '#copyBtn', '#fileName', '#fileStamp', '#resetBtn']) $(id).disabled = true;
+  $('#fileName').value = '';
+  $('#jdInput').focus();
+  toast('Cleared');
+}
+
 // ---------------------------------------------------------------- JD pane
 
 function showRead(on) {
@@ -642,6 +657,7 @@ function toast(msg) {
 
 function wire() {
   $('#analyseBtn').addEventListener('click', () => analyse());
+  $('#clearJd').addEventListener('click', clearJD);
   $('#jdInput').addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) analyse(); });
   $('#editJd').addEventListener('click', () => { showRead(false); $('#jdInput').focus(); });
   $$('.tabs button').forEach(b => b.addEventListener('click', () => showPane(b.dataset.pane)));
