@@ -155,6 +155,7 @@ function analyse(focusResume = true) {
   S.jd = jd; S.match = match; S.focus = null;
   addToCorpus(S.hash, jd);
   compose();
+  refreshFileName();
   showRead(true);
   renderJD();
   renderMatch();
@@ -173,11 +174,44 @@ function addToCorpus(hash, jd) {
 
 function compose() {
   S.resume = S.engine.compose(S.jd, S.match, { overrides: S.overrides });
+  applyAdditions(S.resume);
   S.docx = buildDocx(S.resume);
   S.ats = atsCheck(S.resume, S.docx, { idx: S.engine.idx, match: S.match, resumeText: S.engine.resumeText });
   renderResume();
-  for (const id of ['#docxBtn', '#printBtn', '#copyBtn']) $(id).disabled = false;
+  for (const id of ['#docxBtn', '#printBtn', '#copyBtn', '#fileName', '#fileStamp']) $(id).disabled = false;
   $('#resetBtn').disabled = !Object.keys(S.overrides).length;
+}
+
+// Your own additions for this JD: keywords added to Core Competencies and lines you wrote.
+// Stored with the per-JD overrides under "_add", so Reset clears them too.
+function adds() { return S.overrides._add || (S.overrides._add = { skills: [], lines: [] }); }
+function applyAdditions(r) {
+  const a = S.overrides._add; if (!a) return;
+  if (a.skills.length && r.skills.length) {
+    const have = new Set(r.skills.flatMap(g => g.items.map(i => i.label.toLowerCase())));
+    const extra = a.skills.filter(k => !have.has(k.toLowerCase())).map(k => ({ label: k }));
+    if (extra.length) r.skills.push({ label: 'Also', items: extra });
+  }
+  a.lines.forEach((l, i) => {
+    const role = r.roles.find(x => x.id === l.role); if (!role) return;
+    role.bullets.push({ id: 'add:' + i, text: l.text, alts: [{ text: l.text }], pinned: true, manual: true, custom: true });
+  });
+}
+function cleanAdds() {
+  const a = S.overrides._add;
+  if (a && !a.skills.length && !a.lines.length) delete S.overrides._add;
+}
+
+// Line ideas for a keyword. With related evidence, extend your own line; otherwise give a frame
+// with [brackets] for you to fill, so nothing is claimed that you did not write.
+function suggestions(row) {
+  const kw = row.name, out = [];
+  const a = row.evidence.length && S.engine.pidx.achievements.get(row.evidence[0]);
+  if (a) out.push(a.text.replace(/\{\{([^|}]+)[^}]*\}\}/g, '$1').replace(/[.;]\s*$/, '') + `, applying ${kw}.`);
+  out.push(`Used ${kw} to [what you delivered], [measurable result].`);
+  out.push(`Introduced ${kw} on [programme or product], [result for the client or team].`);
+  out.push(`Worked with [team or stakeholders] on ${kw} for [programme], [outcome].`);
+  return out;
 }
 
 function saveOverrides() {
@@ -265,6 +299,29 @@ function renderMatch() {
   if (!sorted.length) h += '<li class="empty">Nothing here.</li>';
   h += '</ul>';
 
+  // missing and partial keywords: add them on your own terms
+  const want = [...rows].filter(r => r.cat !== 'soft' && (r.status === 'gap' || r.status === 'related' || r.status === 'claimed'))
+    .sort((a, b) => b.weight - a.weight).slice(0, 15);
+  const added = new Set((S.overrides._add?.skills || []).map(k => k.toLowerCase()));
+  const roleOpts = S.resume.roles.map(x => `<option value="${esc(x.id)}">${esc(x.company)}</option>`).join('');
+  h += `<div class="block"><h3>Work these keywords in</h3>
+    <p class="hint">Skills the JD asks for that your resume does not yet prove. Add one to Core Competencies if you have it, or write a line for a role. Suggestions with [brackets] are frames: fill them with what you actually did.</p>`;
+  if (!want.length) h += '<p class="empty">Nothing missing. Every weighted skill is backed by a line.</p>';
+  else {
+    h += '<ul class="kwadd">';
+    for (const r of want) {
+      const sug = suggestions(r);
+      h += `<li data-id="${esc(r.id)}" data-name="${esc(r.name)}"><div class="kwh"><b>${esc(r.name)}</b><span class="chip ${r.status}">${r.status === 'gap' ? 'missing' : 'partial'}</span>
+        <button class="btn quiet" data-kw="skill"${added.has(r.name.toLowerCase()) ? ' disabled' : ''}>${added.has(r.name.toLowerCase()) ? 'In skills' : 'Add to skills'}</button>
+        <button class="btn quiet" data-kw="open">Write a line</button></div>
+        <div class="kwline"><select class="sug" aria-label="Suggested line">${sug.map(t => `<option>${esc(t)}</option>`).join('')}</select>
+        <textarea rows="3" aria-label="Line to add">${esc(sug[0])}</textarea>
+        <div class="kwrow"><select class="role" aria-label="Role">${roleOpts}</select><button class="btn primary" data-kw="line">Add to resume</button></div></div></li>`;
+    }
+    h += '</ul>';
+  }
+  h += '</div>';
+
   // unknown terms inbox
   const unk = S.jd.unknown.filter(u => u.w >= 0.5).slice(0, 20);
   h += `<div class="block"><h3>Terms not in the library</h3>
@@ -345,6 +402,8 @@ function renderResume() {
       const idx = b.alts.findIndex(a => a.text === b.text);
       const n = b.alts.length;
       const notes = [b.verify ? `<span class="note" title="${esc(b.note || 'Only in the resume PDF; not yet confirmed in the dossier.')}">unconfirmed</span>` : '', b.manual ? '<span class="note">edited</span>' : ''].join('');
+      if (b.custom) { h += `<li class="b custom" data-id="${esc(b.id)}"><span class="txt">${markKeywords(b.text)}</span><span class="note">your line</span>
+        <span class="ctl"><button class="iconbtn" data-act="unadd" aria-label="Remove this line">${ICON.del}</button></span></li>`; continue; }
       h += `<li class="b${b.pinned ? ' pinned' : ''}" data-id="${esc(b.id)}"><span class="txt">${markKeywords(b.text)}</span>${notes}
         <span class="ctl">
           ${n > 1 && !b.manual ? `<button class="iconbtn" data-act="prev" aria-label="Previous wording">${ICON.prev}</button><span class="count">${idx >= 0 ? idx + 1 : '–'}/${n}</span><button class="iconbtn" data-act="next" aria-label="Next wording">${ICON.next}</button>` : ''}
@@ -384,6 +443,7 @@ function renderResume() {
 
 function bulletAction(li, act) {
   const id = li.dataset.id;
+  if (act === 'unadd') { adds().lines.splice(+id.slice(4), 1); cleanAdds(); saveOverrides(); compose(); return; }
   const b = S.resume.roles.flatMap(r => r.bullets).find(x => x.id === id);
   const ov = S.overrides[id] || (S.overrides[id] = {});
   if (act === 'prev' || act === 'next') {
@@ -419,10 +479,42 @@ function bulletAction(li, act) {
 
 // ---------------------------------------------------------------- exports
 
+// The company named in the JD, if it states one plainly.
+function companyOf(text) {
+  const NOT = /^(the|our|us|you|we|this|a|an|role|team|company|position|job|opportunity|about|who|what)$/i;
+  const W = "[A-Z][A-Za-z0-9&.'-]*(?:[ \\t]+(?:[A-Z][A-Za-z0-9&.'-]*|of|and|&))*";
+  const pats = [
+    new RegExp(`(?:^|\\n)\\s*(?:company|organi[sz]ation|employer|client)\\s*(?:name)?\\s*[:\\-–]\\s*(${W})`, 'i'),
+    new RegExp(`(?:^|\\n)[ \\t]*[Aa]bout[ \\t]+(?:us[ \\t]*[:\\-–][ \\t]*)?(${W})[ \\t]*(?:\\n|:|$)`),
+    new RegExp(`\\bjoin\\s+(?:the\\s+team\\s+at\\s+)?(${W})`),
+    new RegExp(`\\b(?:at|with)\\s+(${W})(?:,|\\.|\\s+(?:we|is|are|you|where|has|as))`)
+  ];
+  for (const p of pats) {
+    const m = text.match(p);
+    if (!m) continue;
+    const words = m[1].trim().split(/\s+/).filter(w => !NOT.test(w));
+    if (words.length && words.join(' ').length > 1 && !NOT.test(m[1].trim())) return words.slice(0, 4).join(' ');
+  }
+  return '';
+}
+function stamp(d = new Date()) {
+  const z = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}_${z(d.getHours())}${z(d.getMinutes())}`;
+}
+const safe = (x) => x.replace(/[^A-Za-z0-9&+-]+/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
+function defaultName() {
+  const name = safe(S.resume.person.name);
+  const co = S.jd ? safe(companyOf($('#jdInput').value)) : '';
+  const t = S.jd && S.jd.title ? safe(S.jd.title.text).split('_').slice(0, 5).join('_') : '';
+  return [name, 'Resume', co, t, stamp()].filter(Boolean).join('_');
+}
 function fileBase() {
-  const name = S.resume.person.name.replace(/\s+/g, '_');
-  const t = S.jd && S.jd.title ? slug(S.jd.title.text).split('-').slice(0, 5).join('-') : 'tailored';
-  return `${name}_Resume_${t}`;
+  const typed = $('#fileName').value.trim().replace(/\.(docx|pdf)$/i, '');
+  return safe(typed) || defaultName();
+}
+function refreshFileName() {
+  const saved = S.hash && store.get('fn.' + S.hash, '');
+  $('#fileName').value = saved || defaultName();
 }
 
 function downloadDocx() {
@@ -559,7 +651,25 @@ function wire() {
     if (m && !m.dataset.id.startsWith('unk:')) focusSkill(m.dataset.id);
   });
 
+  $('#matchBody').addEventListener('change', (e) => {
+    const sel = e.target.closest('.kwadd select.sug');
+    if (sel) $('textarea', sel.closest('li')).value = sel.value;
+  });
   $('#matchBody').addEventListener('click', (e) => {
+    const kb = e.target.closest('[data-kw]');
+    if (kb) {
+      const li = kb.closest('li'), name = li.dataset.name, act = kb.dataset.kw;
+      if (act === 'open') { li.classList.toggle('open'); if (li.classList.contains('open')) $('textarea', li).focus(); return; }
+      if (act === 'skill') { adds().skills.push(name); toast(`Added “${name}” to Core Competencies`); }
+      if (act === 'line') {
+        const t = $('textarea', li).value.replace(/\s+/g, ' ').trim();
+        if (!t) { toast('Write the line first.'); return; }
+        if (/\[[^\]]*\]/.test(t)) { toast('Replace the [bracketed] parts with what you actually did.'); return; }
+        adds().lines.push({ role: $('select.role', li).value, text: /[.!?]$/.test(t) ? t : t + '.' });
+        toast('Line added to the resume');
+      }
+      saveOverrides(); compose(); renderMatch(); return;
+    }
     const f = e.target.closest('[data-filter]');
     if (f) { S.filter = f.dataset.filter; renderMatch(); return; }
     const li = e.target.closest('.inbox li');
@@ -599,6 +709,8 @@ function wire() {
   });
 
   $('#docxBtn').addEventListener('click', downloadDocx);
+  $('#fileName').addEventListener('change', () => { if (S.hash) store.set('fn.' + S.hash, $('#fileName').value.trim()); });
+  $('#fileStamp').addEventListener('click', () => { if (S.hash) store.del('fn.' + S.hash); $('#fileName').value = S.resume ? defaultName() : ''; });
   $('#printBtn').addEventListener('click', downloadPdf);
   window.addEventListener('beforeprint', fillPrintRoot);
   $('#copyBtn').addEventListener('click', copyText);

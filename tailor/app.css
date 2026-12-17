@@ -237,3 +237,18 @@ dialog .df{display:flex;flex-wrap:wrap;gap:8px;padding:12px 18px;border-top:1px 
   #printRoot ul{margin:2pt 0 0 14pt;padding:0}
   #printRoot li{margin:0 0 2pt;break-inside:avoid}
 }
+
+/* file name for downloads */
+.fname{display:flex;align-items:center;gap:6px;flex:1 1 260px;min-width:0}
+.fname span{font-size:.75rem;color:var(--ink-2);white-space:nowrap}
+.fname input{flex:1;min-width:0;font:inherit;font-size:.8rem;padding:6px 8px;border:1px solid var(--line,#ccc);border-radius:6px;background:transparent;color:inherit}
+/* work missing keywords in */
+.kwadd{list-style:none;margin:0;padding:0}
+.kwadd>li{border-top:1px solid var(--line,#ddd);padding:10px 0}
+.kwh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.kwh b{margin-right:auto}
+.kwline{display:none;margin-top:8px;flex-direction:column;gap:6px}
+.kwadd li.open .kwline{display:flex}
+.kwline select,.kwline textarea{width:100%;font:inherit;font-size:.85rem;padding:6px 8px;border:1px solid var(--line,#ccc);border-radius:6px;background:transparent;color:inherit}
+.kwrow{display:flex;gap:6px}.kwrow select{flex:1;min-width:0}
+li.b.custom .note{margin-left:6px}

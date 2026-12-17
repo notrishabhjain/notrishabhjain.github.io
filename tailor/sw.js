@@ -1,6 +1,6 @@
 // Tailor service worker: works offline after the first visit.
 // Pages and data are network-first (so profile updates arrive), everything else cache-first.
-const CACHE = 'tailor-v1';
+const CACHE = 'tailor-v2';
 const CORE = [
   './', 'index.html', 'app.css', 'manifest.webmanifest',
   'data/profile.json', 'data/rules.json', 'data/skills.txt',
