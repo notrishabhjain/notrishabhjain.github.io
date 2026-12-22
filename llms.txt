@@ -38,6 +38,10 @@ Platforms in service now. He was involved at every stage of each, from the first
 - Skills: Agile and Scrum delivery, planning and scheduling, scope and change control, risk and dependency management, budgeting and P&L, vendor and stakeholder management, BRD/SRS/RFP/DPR, AI scope definition, React, Node.js, PostgreSQL, MongoDB, AWS.
 - Certifications: Certified Scrum Master; Google Project Management Certificate. Education: PGDM (IMT CDL, Ghaziabad); B.Tech, Computer Science (UPTU, Lucknow).
 
+## Full text
+
+- [Full text of the site](https://notrishabhjain.github.io/llms-full.txt): about, experience, AI, every case study and the notes in one file, for assistants that prefer a single document
+
 ## Résumé
 
 - [Résumé (web page)](https://notrishabhjain.github.io/resume/): full experience, skills, education and certifications as HTML
