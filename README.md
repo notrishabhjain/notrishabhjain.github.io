@@ -15,6 +15,7 @@ anything committed here is publicly fetchable.
 - `resume.json`: the résumé in JSON Resume format, and the single source for `/resume/` and the PDF.
   Edit it, then run `node tools/build-resume.mjs` (it refuses confidential terms and phone numbers)
 - `llms.txt`: a plain summary of the site for AI assistants and agents; keep it in step with the pages
+- `llms-full.txt`: the full text of the key pages in one file for AI assistants. Generated: after changing page content run `node tools/build-llms-full.mjs`, then the confidentiality scan.
 - Every public page carries schema.org structured data (Person, ProfilePage, Article and so on)
 - `dossier/`: private, noindex working page
 - `tailor/`: rule-based résumé tailoring tool (no AI), noindex and unlinked; see `tailor/README.md`
