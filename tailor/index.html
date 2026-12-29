@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme-key="tailor.theme">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-QsJ5+r+4QmYSH5mZ31ktcK6MX3ViweZZ8lNTOOTD3rg=' 'sha256-8KQe/NB7Gvg/nFiw7iGvWTVG3W1vsG2Bn5kIjTNV4nM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://*.workers.dev https://*.itsrj.in http://localhost:*; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tailor · Resume Builder</title>
+<meta name="description" content="Resume tailoring: reads a job description, matches it to the master profile and assembles an ATS-ready resume. An AI rewrite is optional.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#A8316F" data-from="--rj-accent">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tailor">
+<script>(function(h){h.setAttribute('data-theme','light');try{var l=localStorage;if(l.getItem(h.getAttribute('data-theme-key')||'rj-theme')==='dark')h.setAttribute('data-theme','dark');['colour','text','space','spacing','contrast','links','motion'].forEach(function(k){var v=l.getItem('rj-'+k);if(v)h.setAttribute('data-'+k,v)})}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="../assets/rj/tokens.css">
+<link rel="stylesheet" href="../assets/rj/look.css">
+<link rel="stylesheet" href="../assets/rj/components.css">
+<link rel="stylesheet" href="../assets/css/display.css">
+<link rel="stylesheet" href="app.css">
+<script src="../assets/js/display.js" defer></script><script src="../assets/rj/ui.js" defer></script>
+</head>
+<body class="rj rj-app">
+<a class="rj-skip" href="#work">Skip to content</a>
+<header class="rj-bar">
+  <h1><a class="rj-brand" href="./">Tailor<span class="rj-hint">resume builder</span></a></h1>
+  <div class="rj-seg rj-panes-seg" role="tablist" aria-label="Panes">
+    <button type="button" role="tab" id="tab-jdPane" aria-controls="jdPane" aria-selected="true">Job</button>
+    <button type="button" role="tab" id="tab-matchPane" aria-controls="matchPane" aria-selected="false">Match</button>
+    <button type="button" role="tab" id="tab-resumePane" aria-controls="resumePane" aria-selected="false">Resume</button>
+  </div>
+  <div class="rj-hint state" id="status" role="status">Loading…</div>
+  <nav class="rj-nav-tools" aria-label="Profile and settings">
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="openProfile" aria-label="Profile" title="Edit your master profile"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="5.5" r="2.7"/><path d="M2.8 14c.6-2.8 2.7-4.3 5.2-4.3s4.6 1.5 5.2 4.3"/></svg><span>Profile</span></button>
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="openLibrary" aria-label="Library" title="Skills library and settings"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 2.5h3v11H3zM7 2.5h3v11H7zM11 3.2l2.6-.7 2.4 10.4-2.6.7z"/></svg><span>Library</span></button>
+    <button class="rj-icon-btn display-btn" type="button" data-dialog="display" aria-label="Display"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg><span>Display</span></button>
+  </nav>
+</header>
+
+<main class="rj-panes" id="work" tabindex="-1">
+  <section class="rj-pane is-active" id="jdPane" aria-labelledby="jdTitle">
+    <div class="rj-pane-head"><h2 id="jdTitle">Job description</h2>
+      <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="clearJd" title="Clear the job description and start again">Clear</button>
+      <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="editJd" hidden>Edit</button>
+      <button type="button" class="rj-btn rj-btn--primary rj-btn--small" id="analyseBtn">Analyse</button>
+    </div>
+    <div class="rj-pane-body">
+      <textarea class="rj-input" id="jdInput" aria-labelledby="jdTitle" spellcheck="false" placeholder="Paste the full job description here: title, responsibilities, requirements, nice-to-haves. Headings help, but are not required."></textarea>
+      <div id="jdRead" hidden>
+        <dl class="rj-pairs" id="jdMeta"></dl>
+        <p class="legend rj-hint"><span class="rj-sr">Underlines in the text show how each skill matches your profile.</span><span><i class="ul matched"></i>Matched</span><span><i class="ul related"></i>Partial</span><span><i class="ul gap"></i>Gap</span><span><i class="ul unk"></i>Not in the library</span></p>
+        <div class="jd-view" id="jdView"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rj-pane" id="matchPane" aria-labelledby="matchTitle">
+    <div class="rj-pane-head"><h2 id="matchTitle">Match</h2></div>
+    <div class="rj-pane-body" id="matchBody"><p class="rj-empty">Analyse a job description to see which of its skills your profile can back up.</p></div>
+  </section>
+
+  <section class="rj-pane" id="resumePane" aria-labelledby="resumeTitle">
+    <div class="rj-pane-head"><h2 id="resumeTitle">Resume</h2>
+      <button type="button" class="rj-btn rj-btn--small" id="aiBtn" title="Rewords your lines for this job, using your own dashboard" aria-haspopup="dialog" disabled>Rewrite with AI</button>
+      <div class="exportbar">
+        <div class="rj-affix fname"><span><label for="fileName">File name</label></span><input id="fileName" class="rj-input" type="text" spellcheck="false" disabled placeholder="Name_Resume_Company_Role_date"><button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="fileStamp" title="Rebuild the name from the JD with the current date and time" disabled>New name</button></div>
+        <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="resetBtn" title="Undo your pins, removals and edits for this job" disabled>Reset</button>
+        <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="copyBtn" disabled>Copy text</button>
+        <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="printBtn" disabled>Download PDF</button>
+        <button type="button" class="rj-btn rj-btn--primary rj-btn--small" id="docxBtn" disabled>Download .docx</button>
+      </div>
+    </div>
+    <div class="rj-pane-body" id="resumeBody"><p class="rj-empty">The tailored resume appears here.</p></div>
+  </section>
+</main>
+
+<dialog class="rj-dialog rj-dialog--wide" id="profileDlg" aria-labelledby="profileDlgTitle">
+  <header><h2 id="profileDlgTitle">Master profile</h2><button type="button" class="rj-icon-btn" data-close aria-label="Close"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5"><path d="M2 2l10 10M12 2L2 12"/></svg></button></header>
+  <div class="rj-dialog-body">
+    <div class="rj-grid" id="contactForm" style="--cols:2;--gap:var(--rj-s4)">
+      <div class="rj-field"><label for="f-name">Name</label><input class="rj-input" id="f-name" name="name" autocomplete="name"></div>
+      <div class="rj-field"><label for="f-location">Location</label><input class="rj-input" id="f-location" name="location"></div>
+      <div class="rj-field"><label for="f-email">Email</label><input class="rj-input" id="f-email" name="email" type="email" autocomplete="email"></div>
+      <div class="rj-field"><label for="f-email2">Second email</label><input class="rj-input" id="f-email2" name="email2" type="email" aria-describedby="email2Hint"><p class="rj-hint" id="email2Hint">Clear it to leave it off the resume.</p></div>
+      <div class="rj-field"><label for="f-phone">Phone</label><input class="rj-input" id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phoneHint"><p class="rj-hint" id="phoneHint">Kept in this browser only, not in the public profile.</p></div>
+      <div class="rj-field"><label for="f-linkedin">LinkedIn</label><input class="rj-input" id="f-linkedin" name="linkedin"></div>
+      <div class="rj-field"><label for="f-website">Website</label><input class="rj-input" id="f-website" name="website"></div>
+    </div>
+    <div class="rj-field json"><label for="profileJson">Full profile (JSON)</label>
+    <textarea class="rj-input" id="profileJson" spellcheck="false" aria-describedby="profileMsg"></textarea></div>
+  </div>
+  <footer>
+    <span class="rj-hint msg" id="profileMsg" role="status">Saved in this browser only. Download it to keep a copy.</span>
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="profileBackup" hidden>Download backup</button>
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="profileReset">Reset to bundled</button>
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="profileDownload">Download JSON</button>
+    <button type="button" class="rj-btn rj-btn--primary rj-btn--small" id="profileSave">Save</button>
+  </footer>
+</dialog>
+
+<dialog class="rj-dialog rj-dialog--wide" id="libraryDlg" aria-labelledby="libraryDlgTitle">
+  <header><h2 id="libraryDlgTitle">Skills library</h2><button type="button" class="rj-icon-btn" data-close aria-label="Close"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5"><path d="M2 2l10 10M12 2L2 12"/></svg></button></header>
+  <div class="rj-dialog-body" id="libraryBody"></div>
+  <footer><button type="button" class="rj-btn rj-btn--primary rj-btn--small" data-close>Done</button></footer>
+</dialog>
+
+<dialog class="rj-dialog rj-dialog--wide" id="aiDlg" aria-labelledby="aiDlgTitle">
+  <header><h2 id="aiDlgTitle">Rewrite with AI</h2><button type="button" class="rj-icon-btn" data-close aria-label="Close"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5"><path d="M2 2l10 10M12 2L2 12"/></svg></button></header>
+  <div class="rj-dialog-body">
+    <form id="aiForm" novalidate>
+      <p>AI rewords your lines for this job. Tailor turns down anything your profile does not back up, and you choose what to use.</p>
+      <div class="rj-field"><label for="aiUrl">Your dashboard address</label><p class="rj-hint" id="aiUrlHint">Sign in there and press Connect Tailor. You come back here connected, once per device. You can also paste a link copied there.</p>
+        <input class="rj-input" id="aiUrl" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="tailor-ai.yourname.workers.dev" aria-describedby="aiUrlHint"></div>
+      <details class="rj-fold" id="aiFirst"><summary><h3>First time: put your dashboard online</h3></summary><div>
+        <ol class="ai-steps"><li>Press the button below. It opens Cloudflare, where a free account is enough, and copies the dashboard to your own accounts.</li><li>Make up a dashboard password when it asks for one, at least 12 characters.</li><li>Open the address it gives you, sign in and add your NVIDIA key.</li></ol>
+        <p><a class="rj-btn rj-btn--small" href="https://deploy.workers.cloudflare.com/?url=https://github.com/notrishabhjain/notrishabhjain.github.io/tree/master/tailor/backend" target="_blank" rel="noopener noreferrer external">Set up on Cloudflare</a></p></div></details>
+      <details class="rj-fold"><summary><h3>What is sent</h3></summary><div>
+        <p>The job description, your summary, and the lines on this resume with their facts go through your dashboard to NVIDIA. Your name, email, phone and LinkedIn are taken out first, and so are email addresses and phone numbers in the job description.</p>
+        <p>NVIDIA's free keys are for trying things out. It may record what is sent and use it to improve its products, so do not use this for a job description you were given in confidence.</p></div></details>
+    </form>
+    <div id="aiLink" hidden><p>Connect Tailor in this browser to <b id="aiHost"></b>?</p><p class="rj-hint">Job descriptions and resume lines you rewrite will go through this address. Go on only if it is your own dashboard.</p></div>
+    <div id="aiWait" hidden><p class="rj-wait" role="status" id="aiWaitText"></p></div>
+    <div id="aiSay" role="status" hidden></div>
+    <div id="aiReview" hidden></div>
+  </div>
+  <footer>
+    <button type="submit" form="aiForm" class="rj-btn rj-btn--primary rj-btn--small" data-for="key">Open dashboard</button>
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" data-ai="close" data-for="link" hidden>Cancel</button>
+    <button type="button" class="rj-btn rj-btn--primary rj-btn--small" data-ai="link" data-for="link" hidden>Connect</button>
+    <a class="rj-btn rj-btn--quiet rj-btn--small" id="aiDash" target="_blank" rel="noopener noreferrer" hidden>Open dashboard</a>
+    <button type="button" class="rj-btn rj-btn--small" data-ai="stop" data-for="wait" hidden>Stop</button>
+    <button type="button" class="rj-btn rj-btn--quiet rj-btn--small" data-ai="again" data-for="say review" hidden>Ask again</button>
+    <button type="button" class="rj-btn rj-btn--primary rj-btn--small" data-ai="close" data-for="say" hidden>Close</button>
+    <button type="button" class="rj-btn rj-btn--primary rj-btn--small" data-ai="use" data-for="review" id="aiUse" hidden>Use rewrites</button>
+  </footer>
+</dialog>
+
+<div id="printRoot"></div>
+
+<script type="module" src="js/app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  const had = !!navigator.serviceWorker.controller;
+  // a new version took over: reload once so the page and its scripts match
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) location.reload(); });
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+</script>
+</body>
+</html>

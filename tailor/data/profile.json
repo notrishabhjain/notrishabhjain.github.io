@@ -1,0 +1,1696 @@
+{
+  "version": 5,
+  "_readme": "Master profile for Tailor. Achievements are stored as parts, not finished sentences, so the app can recombine them for each job description. Syntax is in tailor/README.md. Projects, clients and confidential figures are described rather than named. Anything marked verify:true is from an older resume and not yet reconfirmed. noWeave:true marks a line that tells a story, so Tailor never suggests adding a keyword to it.",
+  "person": {
+    "name": "Rishabh Jain",
+    "location": "New Delhi, India",
+    "email": "rishabh.jain@outlook.in",
+    "email2": "hey@itsrj.in",
+    "phone": "",
+    "linkedin": "linkedin.com/in/rishabh-jain-itsrj",
+    "website": "itsrj.in"
+  },
+  "careerStart": "2015-10",
+  "spelling": "uk",
+  "currentTense": "past",
+  "titles": [
+    "Project Manager",
+    "AI Project Manager",
+    "Technical Project Manager",
+    "AI & Technical Project Manager",
+    "Applied AI Project Manager",
+    "Program Manager",
+    "Portfolio Manager",
+    "Techno-Functional Project Manager",
+    "Digital Transformation Manager",
+    "Product Owner",
+    "Scrum Master",
+    "Blockchain Architect"
+  ],
+  "defaultTitle": "Applied AI Project Manager",
+  "summary": {
+    "_how": "The summary is built only from these broad lines, never from individual achievements. Each line carries tags; the app picks the ones that best fit the JD's skills that your record backs up.",
+    "identity": [
+      {
+        "when": "public",
+        "text": "{title} with {years}+ years in IT, delivering government and enterprise digital programmes from the first requirement through go-live into live operations{domains}."
+      },
+      {
+        "when": "private",
+        "text": "{title} with {years}+ years in IT, delivering enterprise and government digital programmes from the first requirement through go-live into live operations{domains}."
+      }
+    ],
+    "domains": [
+      {
+        "label": "financial services",
+        "tags": [
+          "Financial services",
+          "Banking",
+          "Payments",
+          "BFSI",
+          "Fintech",
+          "Insurance",
+          "Capital markets"
+        ]
+      },
+      {
+        "label": "renewable energy",
+        "tags": [
+          "Renewable energy",
+          "Energy sector",
+          "Sustainability",
+          "Hydrogen economy"
+        ]
+      },
+      {
+        "label": "IT services",
+        "tags": [
+          "IT services",
+          "Managed services",
+          "Global delivery model"
+        ]
+      },
+      {
+        "label": "HR technology",
+        "tags": [
+          "Human resources technology"
+        ]
+      }
+    ],
+    "capabilities": [
+      {
+        "text": "full project ownership (scope, schedule, budget and risk)",
+        "tags": [
+          "Scope management",
+          "Scheduling",
+          "Budget management",
+          "Risk management",
+          "Project planning",
+          "Project management",
+          "Program management",
+          "Delivery management",
+          "Project estimation"
+        ]
+      },
+      {
+        "text": "end-to-end delivery of digital platforms",
+        "tags": [
+          "Program delivery",
+          "Project delivery",
+          "End-to-end delivery",
+          "Go-live management",
+          "Delivery management",
+          "Project management",
+          "Program management"
+        ]
+      },
+      {
+        "text": "programme governance and change control",
+        "tags": [
+          "Project governance",
+          "Governance",
+          "Risk management",
+          "Risk register",
+          "Change control",
+          "PMO",
+          "Status reporting",
+          "Steering committee",
+          "Issue management"
+        ]
+      },
+      {
+        "text": "multi-vendor and multi-agency coordination",
+        "tags": [
+          "Vendor management",
+          "Multi-vendor management",
+          "Cross-functional coordination",
+          "Dependency management",
+          "Contract management"
+        ]
+      },
+      {
+        "text": "senior stakeholder management",
+        "tags": [
+          "Stakeholder management",
+          "Executive stakeholder management",
+          "Government stakeholder management",
+          "Client relationship management",
+          "Executive reporting",
+          "Executive communication"
+        ]
+      },
+      {
+        "text": "requirements and functional specifications",
+        "tags": [
+          "Requirements gathering",
+          "Requirements analysis",
+          "Business analysis",
+          "Functional specifications",
+          "Business requirements document",
+          "Product requirements",
+          "User stories",
+          "Techno-functional delivery"
+        ]
+      },
+      {
+        "text": "process re-engineering and workflow design",
+        "tags": [
+          "Business process re-engineering",
+          "Workflow design",
+          "Process improvement",
+          "Process mapping",
+          "As-is to-be analysis"
+        ]
+      },
+      {
+        "text": "agile and hybrid delivery",
+        "tags": [
+          "Agile",
+          "Scrum",
+          "Hybrid delivery",
+          "Sprint planning",
+          "Kanban",
+          "SAFe",
+          "Backlog management",
+          "Agile ceremonies"
+        ]
+      },
+      {
+        "text": "P&L ownership and delivery turnaround",
+        "tags": [
+          "P&L management",
+          "Delivery turnaround",
+          "Budget management",
+          "Cost management",
+          "Commercial management",
+          "Financial management",
+          "Margin management"
+        ]
+      },
+      {
+        "text": "procurement through DPRs and RFPs",
+        "tags": [
+          "Procurement",
+          "RFP management",
+          "Detailed project report",
+          "Proposal writing",
+          "Bid management",
+          "Statement of work"
+        ]
+      },
+      {
+        "text": "service delivery and SLA management",
+        "tags": [
+          "SLA management",
+          "Service delivery",
+          "Application support",
+          "IT service management",
+          "Incident management",
+          "MTTR",
+          "High availability"
+        ]
+      },
+      {
+        "text": "security audits and regulatory compliance",
+        "tags": [
+          "Security audits",
+          "Compliance management",
+          "Information security",
+          "Audit management",
+          "Vulnerability assessment and penetration testing",
+          "CERT-In",
+          "STQC",
+          "Regulatory change"
+        ]
+      },
+      {
+        "text": "applied AI with human oversight",
+        "tags": [
+          "Artificial intelligence",
+          "AI governance",
+          "AI product management",
+          "Machine learning",
+          "Generative AI",
+          "Intelligent automation",
+          "Large language models"
+        ]
+      },
+      {
+        "text": "leading delivery and support teams",
+        "tags": [
+          "Team leadership",
+          "People management",
+          "Leadership",
+          "Hiring and recruitment",
+          "Performance management",
+          "Distributed teams"
+        ]
+      },
+      {
+        "text": "user adoption and change management",
+        "tags": [
+          "Change management",
+          "User adoption",
+          "Training delivery",
+          "Change leadership"
+        ]
+      },
+      {
+        "text": "technical solution design",
+        "tags": [
+          "Solution design",
+          "Solution architecture",
+          "Software architecture",
+          "Data modeling",
+          "System design",
+          "APIs",
+          "Systems integration",
+          "Cloud computing"
+        ]
+      },
+      {
+        "text": "blockchain and full-stack engineering",
+        "tags": [
+          "Blockchain",
+          "Hyperledger Fabric",
+          "Ethereum",
+          "Smart contracts",
+          "Full-stack development",
+          "Software development",
+          "Back-end development",
+          "Verifiable credentials"
+        ]
+      }
+    ],
+    "approach": [
+      {
+        "text": "Owns the whole delivery surface on fixed-date programmes: scope, schedule, budget, people, vendors and governance.",
+        "tags": [
+          "Project management",
+          "Program management",
+          "Delivery management",
+          "Scope management",
+          "Budget management",
+          "Vendor management",
+          "Project governance",
+          "Team leadership",
+          "Deadline management",
+          "Portfolio management"
+        ]
+      },
+      {
+        "text": "Works across ministries, vendors and technical teams that do not report to one another, and plans around what cannot move: a statute, a date or a security audit.",
+        "tags": [
+          "Stakeholder management",
+          "Government stakeholder management",
+          "Vendor management",
+          "Multi-vendor management",
+          "Deadline management",
+          "Regulatory change",
+          "Cross-functional coordination",
+          "Public sector"
+        ]
+      },
+      {
+        "text": "Started in software engineering and blockchain architecture, so architecture, data models and security findings get reviewed directly rather than relayed.",
+        "tags": [
+          "Software development",
+          "Software architecture",
+          "Blockchain",
+          "Technical program management",
+          "Solution architecture",
+          "Full-stack development",
+          "Systems integration",
+          "APIs",
+          "Cloud computing",
+          "DevOps"
+        ]
+      },
+      {
+        "text": "Scopes AI into products where it helps, with a named person responsible for every decision.",
+        "tags": [
+          "Artificial intelligence",
+          "AI governance",
+          "AI product management",
+          "Generative AI",
+          "Machine learning",
+          "Large language models"
+        ]
+      },
+      {
+        "text": "Comfortable carrying product ownership and Scrum responsibilities alongside project management.",
+        "tags": [
+          "Agile",
+          "Scrum",
+          "Product Owner role",
+          "Scrum Master role",
+          "Product management",
+          "Backlog management"
+        ]
+      },
+      {
+        "text": "Fixes how the work is organised before cutting cost, and measures results rather than deliverables.",
+        "tags": [
+          "Delivery turnaround",
+          "P&L management",
+          "Cost management",
+          "Operational excellence",
+          "Workforce optimization",
+          "KPIs",
+          "SLA management",
+          "Process improvement"
+        ]
+      }
+    ]
+  },
+  "roles": [
+    {
+      "id": "bdo",
+      "company": "BDO India",
+      "title": "Manager, Digital Transformation",
+      "location": "New Delhi",
+      "start": "2026-01",
+      "end": "present",
+      "client": "Central government digital-governance agency",
+      "sector": "public",
+      "industries": [
+        "Consulting",
+        "Public sector"
+      ]
+    },
+    {
+      "id": "infosys",
+      "company": "Infosys",
+      "title": "Project Manager",
+      "location": "Pune",
+      "start": "2024-11",
+      "end": "2026-01",
+      "client": "Global wind-energy company",
+      "sector": "private",
+      "industries": [
+        "IT services",
+        "Renewable energy",
+        "Enterprise software"
+      ]
+    },
+    {
+      "id": "ey",
+      "company": "EY India",
+      "title": "Senior Consultant, Government",
+      "location": "Delhi",
+      "start": "2022-04",
+      "end": "2024-11",
+      "client": "Central government ministries",
+      "sector": "public",
+      "industries": [
+        "Consulting",
+        "Public sector"
+      ]
+    },
+    {
+      "id": "ust",
+      "company": "UST Global",
+      "title": "Software Engineering Lead, Blockchain Architect",
+      "location": "Noida",
+      "start": "2021-06",
+      "end": "2022-04",
+      "client": "Global professional-services firm",
+      "sector": "private",
+      "industries": [
+        "IT services",
+        "Human resources technology"
+      ]
+    },
+    {
+      "id": "valuecoders",
+      "company": "ValueCoders",
+      "title": "SDE",
+      "location": "Noida",
+      "start": "2020-06",
+      "end": "2021-06",
+      "client": "",
+      "sector": "private",
+      "industries": [
+        "IT services"
+      ]
+    },
+    {
+      "id": "tcs",
+      "company": "Tata Consultancy Services",
+      "title": "IT Analyst",
+      "location": "Gurugram",
+      "start": "2015-10",
+      "end": "2020-05",
+      "client": "UK-based banking client",
+      "sector": "private",
+      "industries": [
+        "IT services",
+        "BFSI"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "bdo-commission-ship",
+      "role": "bdo",
+      "strength": 9,
+      "src": "site",
+      "text": "Led delivery of a statutory commission's case-management platform from kick-off to go-live in about a month, across four organisations with no reporting line between them, by cutting the plan from five sprints to two and building the modules in parallel.",
+      "core": "lead|direct :: delivery of a statutory commission's case-management platform from kick-off to go-live in about a month",
+      "parts": [
+        "scope :: across four organisations with no reporting line between them #Multi-vendor management #Stakeholder management #Influencing without authority",
+        "scope :: with a team of eight #Team leadership",
+        "method :: cut :: the plan from five sprints to two #Project planning #Agile",
+        "method :: build :: the modules in parallel #Parallel workstreams #Dependency management",
+        "purpose :: against a deadline fixed in law #Deadline management #Public sector"
+      ],
+      "tags": [
+        "Program delivery",
+        "Rapid delivery",
+        "GovTech",
+        "Delivery management",
+        "Go-live management",
+        "Project management"
+      ]
+    },
+    {
+      "id": "bdo-commission-workflow",
+      "role": "bdo",
+      "strength": 8,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Replaced the commission's spreadsheet-based process with an auditable workflow: every case moves through creation, examination, referral and review, with a named officer at each step and an append-only audit log.",
+      "core": "replace :: the commission's spreadsheet-based process with an auditable workflow",
+      "parts": [
+        "list :: every case moves through creation, examination, referral and review, with a named officer at each step and an append-only audit log #Workflow design #State machine design #Audit trails #Role-based access control"
+      ],
+      "tags": [
+        "Workflow design",
+        "Business process re-engineering",
+        "Digital transformation",
+        "Techno-functional delivery"
+      ]
+    },
+    {
+      "id": "bdo-commission-spec",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Used the officers' own review workbook as the first requirement and baselined scope through a BRD and an as-built functional specification of 140+ requirements across 11 modules.",
+      "core": "use :: the officers' own review workbook as the first requirement",
+      "parts": [
+        "and :: baseline :: scope through a BRD and an as-built functional specification of 140+ requirements across 11 modules #Business requirements document #Functional specifications #Scope management #Requirements traceability"
+      ],
+      "tags": [
+        "Requirements gathering",
+        "Functional specifications",
+        "Requirements analysis",
+        "Techno-functional delivery"
+      ]
+    },
+    {
+      "id": "bdo-commission-scale",
+      "role": "bdo",
+      "strength": 8,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Sized the platform for about ten times its launch volume so it would need no re-architecture within the commission's term; daily case intake rose roughly twentyfold.",
+      "core": "size :: the platform for about ten times its launch volume",
+      "parts": [
+        "purpose! :: so it would need no re-architecture within the commission's term #Scalability #Software architecture",
+        "coda :: daily case intake rose roughly twentyfold #Process improvement #Operational excellence"
+      ],
+      "tags": [
+        "Scalability",
+        "Solution architecture",
+        "Capacity planning"
+      ]
+    },
+    {
+      "id": "bdo-commission-data",
+      "role": "bdo",
+      "strength": 5,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Ran the one-time migration of legacy spreadsheet data from more than a dozen offices with no common structure as a separate stream, so it could not block module delivery.",
+      "core": "run :: the one-time migration of legacy spreadsheet data from more than a dozen offices with no common structure",
+      "parts": [
+        "scope! :: as a separate stream #Parallel workstreams",
+        "purpose :: so it could not block module delivery #Dependency management"
+      ],
+      "tags": [
+        "Data migration",
+        "Data quality"
+      ]
+    },
+    {
+      "id": "bdo-commission-governance",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Ran delivery governance across four bodies with no reporting line: a weekly steering committee, status reports naming an owner for every dependency, and prototype walkthroughs with agency and commission leadership.",
+      "core": "run :: delivery governance across four bodies with no reporting line",
+      "parts": [
+        "list! :: a weekly steering committee, status reports naming an owner for every dependency, and prototype walkthroughs with agency and commission leadership #Steering committee #Status reporting #Dependency management #Executive stakeholder management #Prototyping"
+      ],
+      "tags": [
+        "Project governance",
+        "Stakeholder management",
+        "Government stakeholder management",
+        "Cross-functional coordination"
+      ],
+      "exclusive": [
+        "bdo-pm-governance"
+      ]
+    },
+    {
+      "id": "bdo-cert-launch",
+      "role": "bdo",
+      "strength": 9,
+      "src": "site",
+      "text": "Led a multi-crore national clean-energy certification platform from the first client meeting to its public launch by the Union Minister, with a team of ten; it is now the national route to certification and compliance.",
+      "core": "lead|direct|take :: a multi-crore national clean-energy certification platform from the first client meeting to its public launch by the Union Minister",
+      "parts": [
+        "scope :: with a team of ten #Team leadership",
+        "outcome :: making it the national route to certification and compliance #Digital public infrastructure #Public sector"
+      ],
+      "tags": [
+        "Go-live management",
+        "Product launch",
+        "Renewable energy",
+        "GovTech",
+        "Certification schemes",
+        "End-to-end delivery",
+        "Program delivery",
+        "Project management"
+      ],
+      "noWeave": true
+    },
+    {
+      "id": "bdo-cert-process",
+      "role": "bdo",
+      "strength": 8,
+      "src": "site",
+      "text": "Defined a first-of-its-kind certification process with the client ministry before any build, mapping every user journey from the scheme rules, and got about 250 features across 11 modules signed off before the first sprint.",
+      "core": "define :: a first-of-its-kind certification process with the client ministry before any build",
+      "parts": [
+        "method :: map :: every user journey from the scheme rules #Process mapping #Customer journey mapping #Requirements gathering",
+        "and :: get :: about 250 features across 11 modules signed off before the first sprint #Scope management #Requirements traceability #Software requirements specification"
+      ],
+      "tags": [
+        "Business process re-engineering",
+        "Requirements gathering",
+        "Product requirements",
+        "Process mapping"
+      ]
+    },
+    {
+      "id": "bdo-cert-version",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Specified that an amended certificate becomes a new version and never overwrites the original, across all four certificate types, so the full history survives a challenge years later.",
+      "core": "specify :: that an amended certificate becomes a new version and never overwrites the original",
+      "parts": [
+        "scope! :: across all four certificate types",
+        "purpose :: so the full history survives a challenge years later #Audit trails #Compliance management"
+      ],
+      "tags": [
+        "Versioning",
+        "Audit trails",
+        "Technical specifications",
+        "Data modeling",
+        "Certification schemes"
+      ]
+    },
+    {
+      "id": "bdo-audit",
+      "role": "bdo",
+      "strength": 8,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Took both platforms through external security audits before launch; an internal review closed over 90% of findings before the external audit began, so it needed only one short round of fixes.",
+      "core": "take|get :: both platforms through external security audits before launch",
+      "parts": [
+        "coda :: an internal review closed over 90% of findings before the external audit began #Security remediation #Application security",
+        "coda :: it needed only one short round of fixes"
+      ],
+      "tags": [
+        "Security audits",
+        "Information security",
+        "Compliance management",
+        "Audit management",
+        "Vulnerability assessment and penetration testing"
+      ]
+    },
+    {
+      "id": "bdo-cert-uat",
+      "role": "bdo",
+      "strength": 6,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Re-planned delivery when the cloud environment arrived two and a half weeks before the UAT target, released UAT in phases with producers, verifiers and the approving committee, and held the launch date.",
+      "core": "re-plan :: delivery when the cloud environment arrived two and a half weeks before the UAT target",
+      "parts": [
+        "and :: release :: UAT in phases with producers, verifiers and the approving committee #User acceptance testing #Phased rollout #Stakeholder management",
+        "and :: hold :: the launch date #Deadline management"
+      ],
+      "tags": [
+        "Project planning",
+        "Risk management",
+        "User acceptance testing",
+        "Dependency management"
+      ]
+    },
+    {
+      "id": "bdo-cert-change",
+      "role": "bdo",
+      "strength": 6,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Ran change control against a signed requirements baseline; the first change request after launch touched the workflow itself and was ready in about three days.",
+      "core": "run :: change control against a signed requirements baseline",
+      "parts": [
+        "coda :: the first change request after launch touched the workflow itself and was ready in about three days"
+      ],
+      "tags": [
+        "Change control",
+        "Scope management",
+        "Project governance"
+      ]
+    },
+    {
+      "id": "bdo-pm-governance",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "exclusive": [
+        "bdo-commission-governance"
+      ],
+      "patterns": "OC",
+      "text": "Set up the delivery cadence and escalation path: daily stand-ups, weekly blocker reviews, a Director-level review at each milestone, monthly progress reports and a defined route to the client's programme director.",
+      "core": "set up :: the delivery cadence and escalation path",
+      "parts": [
+        "list! :: daily stand-ups, weekly blocker reviews, a Director-level review at each milestone, monthly progress reports and a defined route to the client's programme director #Agile ceremonies #Status reporting #Escalation management #Executive reporting"
+      ],
+      "tags": [
+        "Project governance",
+        "Status reporting",
+        "Escalation management",
+        "Governance"
+      ]
+    },
+    {
+      "id": "bdo-commission-ai",
+      "role": "bdo",
+      "strength": 9,
+      "src": "site",
+      "text": "Led a statutory commission's AI examination layer with the agency's AI engineers: it separates each demand in the commission's submissions, groups duplicates and flags non-actionable items without deleting them, with results reviewed theme by theme with the commission's directors.",
+      "core": "lead|direct :: a statutory commission's AI examination layer with the agency's AI engineers",
+      "parts": [
+        "list :: separating each demand in the submissions, grouping duplicates and flagging non-actionable items without deleting them #Natural language processing #Machine learning",
+        "coda :: results were reviewed theme by theme with the commission's directors #AI governance"
+      ],
+      "tags": [
+        "Artificial intelligence",
+        "AI product management",
+        "AI governance",
+        "Requirements analysis",
+        "Human in the loop",
+        "AI guardrails",
+        "Intelligent document processing"
+      ]
+    },
+    {
+      "id": "bdo-council-ai",
+      "role": "bdo",
+      "strength": 9,
+      "src": "site",
+      "text": "Led an AI-assisted representation platform for a national tax council, reusing the commission's engine, and evaluated it field by field against the council's own model on 56 representations, including the fields where it was behind.",
+      "core": "lead|direct :: an AI-assisted representation platform for a national tax council",
+      "parts": [
+        "method :: reuse :: the commission's engine #Artificial intelligence",
+        "and :: evaluate :: it field by field against the council's own model on 56 representations #AI governance",
+        "coda :: the results included the fields where it was behind"
+      ],
+      "tags": [
+        "Artificial intelligence",
+        "AI product management",
+        "AI governance",
+        "Product roadmap",
+        "AI evaluation",
+        "Human in the loop"
+      ]
+    },
+    {
+      "id": "bdo-cert-ai-rfq",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Wrote the Phase 2 AI scope and request for quotation for the certification platform: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first; approved for procurement.",
+      "core": "write :: the Phase 2 AI scope and request for quotation for the certification platform",
+      "parts": [
+        "list :: six advisory modules, accepted against a golden dataset of decided cases in shadow mode first #AI governance",
+        "coda :: approved for procurement #Procurement #RFQ"
+      ],
+      "tags": [
+        "Artificial intelligence",
+        "AI product management",
+        "AI governance",
+        "Requirements analysis",
+        "AI evaluation"
+      ]
+    },
+    {
+      "id": "bdo-ai-delivery",
+      "role": "bdo",
+      "strength": 6,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Ran delivery as an AI-assisted lifecycle with Claude across requirements, prototypes, sprint planning and reporting, checking every figure against its source and keeping a person accountable for every output.",
+      "core": "run :: delivery as an AI-assisted lifecycle with Claude",
+      "parts": [
+        "scope :: across requirements, prototypes, sprint planning and reporting #Prototyping #Status reporting",
+        "then :: check :: every figure against its source #Quality management",
+        "then :: keep :: a person accountable for every output #AI governance"
+      ],
+      "tags": [
+        "AI-assisted delivery",
+        "Generative AI",
+        "Large language models",
+        "Process improvement"
+      ]
+    },
+    {
+      "id": "bdo-team",
+      "role": "bdo",
+      "strength": 8,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Owned delivery of concurrent national government platforms, each with its own client ministry, agencies and fixed date, managing scope, schedule, budget and risk with a team of eight.",
+      "core": "own :: delivery of concurrent national government platforms, each with its own client ministry, agencies and fixed date",
+      "parts": [
+        "then! :: manage :: scope, schedule, budget and risk with a team of eight #Scope management #Scheduling #Budget management #Risk management #Team leadership"
+      ],
+      "tags": [
+        "Portfolio management",
+        "Multi-project management",
+        "Program management",
+        "Delivery management",
+        "Project management"
+      ]
+    },
+    {
+      "id": "bdo-live-ops",
+      "role": "bdo",
+      "strength": 8,
+      "src": "site",
+      "text": "Run both national platforms in live operations: officer onboarding, data loads, release sign-off and change control, with the first workflow change delivered in about three days.",
+      "core": "run :: both national platforms in live operations",
+      "parts": [
+        "scope :: covering officer onboarding, data loads, release sign-off and change control #Release management #Change control #Service delivery",
+        "outcome :: with the first workflow change delivered in about three days #Change control"
+      ],
+      "tags": [
+        "Service delivery",
+        "Release management",
+        "End-to-end delivery",
+        "Go-live management",
+        "Project management"
+      ]
+    },
+    {
+      "id": "bdo-commission-live",
+      "role": "bdo",
+      "strength": 7,
+      "src": "site",
+      "text": "Made the platform the working system for the commission's caseload from its national, online-only call for submissions, through examination and review.",
+      "core": "make :: the platform the working system for the commission's caseload",
+      "parts": [
+        "scope :: from its national, online-only call for submissions through examination and review #Public sector #Large-scale programs"
+      ],
+      "tags": [
+        "GovTech",
+        "Public sector",
+        "Digital public infrastructure",
+        "End-to-end delivery"
+      ],
+      "noWeave": true
+    },
+    {
+      "id": "inf-turnaround",
+      "role": "infosys",
+      "strength": 10,
+      "src": "site",
+      "text": "Took a loss-making unit to about 15% profit within six months, and around 25% since, by fixing how the work was organised (SOPs and a new L1.5 support layer) before reducing headcount.",
+      "core": "take|bring :: a loss-making unit to about 15% profit within six months",
+      "parts": [
+        "scope :: and around 25% since #P&L management",
+        "method :: fix :: how the work was organised (SOPs and a new L1.5 support layer) before reducing headcount #Standard operating procedures #Operational excellence #Workforce optimization"
+      ],
+      "tags": [
+        "P&L management",
+        "Delivery turnaround",
+        "Cost management",
+        "Commercial management",
+        "Financial management"
+      ],
+      "noWeave": true
+    },
+    {
+      "id": "inf-portfolio",
+      "role": "infosys",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Owned a $2M+ a year application portfolio (about Rs 15 crore) for a global wind-energy company: the P&L, delivery, service levels and a team of 35.",
+      "core": "own :: a $2M+ a year application portfolio (about Rs 15 crore) for a global wind-energy company",
+      "parts": [
+        "list :: the P&L, delivery, service levels and a team of 35 #P&L management #Team leadership #SLA management"
+      ],
+      "tags": [
+        "Portfolio management",
+        "Application portfolio management",
+        "P&L management",
+        "Renewable energy",
+        "Delivery management"
+      ]
+    },
+    {
+      "id": "inf-sla",
+      "role": "infosys",
+      "strength": 8,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Held 99.9% service levels across about 55 applications that support wind turbines running 24×7.",
+      "core": "hold|maintain :: 99.9% service levels across about 55 applications that support wind turbines running 24×7",
+      "parts": [],
+      "tags": [
+        "SLA management",
+        "Application support",
+        "High availability",
+        "Renewable energy",
+        "IT service management",
+        "Service delivery"
+      ]
+    },
+    {
+      "id": "inf-mttr",
+      "role": "infosys",
+      "strength": 8,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Cut {{the time to fix a production issue|MTTR}} from 4 days to under 12 hours, with automation now covering 70–80% of the portfolio.",
+      "core": "cut|reduce :: {{the time to fix a production issue|MTTR}} from 4 days to under 12 hours",
+      "parts": [
+        "outcome :: with automation now covering 70–80% of the portfolio #Automation #Process automation"
+      ],
+      "tags": [
+        "MTTR",
+        "Incident management",
+        "Process automation",
+        "Operational excellence"
+      ]
+    },
+    {
+      "id": "inf-ai",
+      "role": "infosys",
+      "strength": 9,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Brought AI into ticket routing and closure in stages: it first watched the support tickets, then handled a six-hour window, then full days, each step gated on evidence from the one before; it reached production and was never rolled back.",
+      "core": "bring :: AI into ticket routing and closure in stages",
+      "parts": [
+        "list :: it first watched the support tickets, then handled a six-hour window, then full days, each step gated on evidence from the one before #AI governance #Phased rollout",
+        "coda :: it reached production and was never rolled back"
+      ],
+      "tags": [
+        "Artificial intelligence",
+        "Intelligent automation",
+        "Incident management",
+        "Process automation",
+        "IT service management"
+      ]
+    },
+    {
+      "id": "inf-commercial",
+      "role": "infosys",
+      "strength": 7,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Turned out-of-scope work that had been delivered for free into separately scoped, paid work, worth about $200,000 a year of new business.",
+      "core": "turn :: out-of-scope work that had been delivered for free into separately scoped, paid work",
+      "parts": [
+        "outcome! :: worth about $200,000 a year of new business #Revenue growth"
+      ],
+      "tags": [
+        "Business development",
+        "Commercial management",
+        "Scope management",
+        "Contract management",
+        "Account management"
+      ]
+    },
+    {
+      "id": "inf-team",
+      "role": "infosys",
+      "strength": 7,
+      "src": "site",
+      "text": "Ran a team of 35, 20 in delivery and 15 in support, holding the Project Manager, Product Owner and Scrum Master roles at the same time.",
+      "core": "run|manage :: a team of 35, 20 in delivery and 15 in support",
+      "parts": [
+        "then :: hold :: the Project Manager, Product Owner and Scrum Master roles at the same time #Product Owner role #Scrum Master role #Scrum #Agile"
+      ],
+      "tags": [
+        "Team leadership",
+        "People management",
+        "Application support",
+        "Delivery management"
+      ]
+    },
+    {
+      "id": "inf-targets",
+      "role": "infosys",
+      "strength": 5,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Measured support, enhancements and changes against separate targets instead of one blended number, which showed where the service was actually failing.",
+      "core": "measure :: support, enhancements and changes against separate targets",
+      "parts": [
+        "scope! :: instead of one blended number",
+        "outcome :: which showed where the service was actually failing #Root cause analysis"
+      ],
+      "tags": [
+        "KPIs",
+        "SLA management",
+        "Service delivery"
+      ]
+    },
+    {
+      "id": "inf-incident",
+      "role": "infosys",
+      "strength": 6,
+      "src": "site",
+      "text": "Led the overnight response when a third-party safety-alerting service failed with two technicians on a turbine, keeping manual all-clear controls in place until the provider restored service.",
+      "core": "lead :: the overnight response when a third-party safety-alerting service failed with two technicians on a turbine",
+      "parts": [
+        "then :: keep :: manual all-clear controls in place until the provider restored service #Risk management #Escalation management"
+      ],
+      "tags": [
+        "Incident management",
+        "Escalation management",
+        "Risk management"
+      ],
+      "noWeave": true
+    },
+    {
+      "id": "inf-cio",
+      "role": "infosys",
+      "strength": 6,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Reset the relationship with the client's senior IT leaders with a fixed reporting and escalation routine.",
+      "core": "reset :: the relationship with the client's senior IT leaders",
+      "parts": [
+        "scope! :: with a fixed reporting and escalation routine #Status reporting #Escalation management"
+      ],
+      "tags": [
+        "Executive stakeholder management",
+        "Client relationship management",
+        "Stakeholder management"
+      ]
+    },
+    {
+      "id": "ey-registry",
+      "role": "ey",
+      "strength": 10,
+      "src": "site",
+      "text": "Moved a national regulatory registry from a paper-based office to a live digital platform for 40 million members, with application processing more than 70% faster.",
+      "core": "move|take :: a national regulatory registry from a paper-based office to a live digital platform",
+      "parts": [
+        "scope! :: for 40 million members #Large-scale programs",
+        "outcome :: with application processing more than 70% faster #Process improvement #Operational excellence"
+      ],
+      "tags": [
+        "Digital transformation",
+        "GovTech",
+        "Program delivery",
+        "Public sector",
+        "Large-scale programs",
+        "End-to-end delivery"
+      ]
+    },
+    {
+      "id": "ey-registry-bpr",
+      "role": "ey",
+      "strength": 7,
+      "src": "site",
+      "text": "Ran the business process re-engineering study before any system design and redesigned around accountability: role-based access for every officer and escalation notices when a file sits five, seven or fifteen days.",
+      "core": "run :: the business process re-engineering study before any system design",
+      "parts": [
+        "and :: redesign :: around accountability #Process improvement",
+        "list :: role-based access for every officer and escalation notices when a file sits five, seven or fifteen days #Role-based access control #Escalation management #Workflow design"
+      ],
+      "tags": [
+        "Business process re-engineering",
+        "As-is to-be analysis",
+        "Process mapping",
+        "Business analysis"
+      ]
+    },
+    {
+      "id": "ey-registry-law",
+      "role": "ey",
+      "strength": 9,
+      "src": "site",
+      "text": "Found that the governing statute, not the technology, was the blocker, and proposed amendments making electronic notices and Aadhaar-based digital signatures legally valid; they were enacted in about six months.",
+      "core": "propose :: amendments to the governing statute making electronic notices and Aadhaar-based digital signatures legally valid",
+      "parts": [
+        "purpose :: so the digital process had legal standing #Regulatory change #Compliance management #Aadhaar #Digital signatures",
+        "coda! :: they were enacted in about six months #Government stakeholder management"
+      ],
+      "facts": [
+        "Found that the statute, not the technology, was the blocker."
+      ],
+      "tags": [
+        "Regulatory change",
+        "Public policy",
+        "Government stakeholder management",
+        "Digital transformation",
+        "Compliance management"
+      ],
+      "patterns": "OC",
+      "noWeave": true
+    },
+    {
+      "id": "ey-dpr",
+      "role": "ey",
+      "strength": 8,
+      "src": "site",
+      "exclusive": [
+        "ey-citizen-portal-rfp"
+      ],
+      "text": "Authored the DPR and RFP, ran vendor onboarding and held client-side delivery oversight against them, taking the vendor back to agreed scope on deviation and escalating through the ministry when needed.",
+      "core": "author|write :: the DPR and RFP",
+      "parts": [
+        "and :: run :: vendor onboarding #Vendor management",
+        "and :: hold :: client-side delivery oversight against them #Governance #Vendor management",
+        "then :: take :: the vendor back to agreed scope on deviation #Scope management #Vendor management #Contract management",
+        "then :: escalate :: through the ministry when needed #Escalation management"
+      ],
+      "tags": [
+        "RFP management",
+        "Detailed project report",
+        "Procurement",
+        "Vendor management",
+        "Governance"
+      ]
+    },
+    {
+      "id": "ey-websites",
+      "role": "ey",
+      "strength": 7,
+      "src": "site",
+      "text": "Standardised 80+ government department and ministry websites onto a common framework (STQC certification, security audits and shared information architecture), converting a fragmented national digital footprint into a homogeneous one.",
+      "core": "standardise :: 80+ government department and ministry websites onto a common framework",
+      "parts": [
+        "detail :: STQC certification, security audits and shared information architecture #STQC #Security audits #Information architecture",
+        "result :: convert :: a fragmented national digital footprint into a homogeneous one #Digital transformation"
+      ],
+      "tags": [
+        "Standard operating procedures",
+        "Compliance management",
+        "GovTech",
+        "Web development",
+        "Government digital standards"
+      ]
+    },
+    {
+      "id": "ey-benchmark",
+      "role": "ey",
+      "strength": 8,
+      "src": "site",
+      "text": "Project-managed the benchmarking workstream behind a 150+ parameter national ranking framework for government websites, working the parameters, ranking and scoring with academic research partners; results were reported at the top of the civil service.",
+      "core": "project-manage :: the benchmarking workstream behind a 150+ parameter national ranking framework for government websites",
+      "parts": [
+        "then :: work :: the parameters, ranking and scoring with academic research partners #Benchmarking #Stakeholder management",
+        "coda :: results were reported at the top of the civil service #Executive stakeholder management #Executive reporting",
+        "coda :: the framework now gates new government sites before they go live #Compliance management #Government digital standards"
+      ],
+      "tags": [
+        "Project management",
+        "Benchmarking",
+        "KPIs",
+        "Government stakeholder management",
+        "Workstream management"
+      ]
+    },
+    {
+      "id": "ey-benchmark-adoption",
+      "role": "ey",
+      "strength": 8,
+      "src": "site",
+      "text": "Won adoption across 80 departments by routing authority rather than persuading each one: a senior mandate through the national cyber-security agency, with a nodal officer in every department answerable for closing findings.",
+      "core": "win :: adoption across 80 departments",
+      "parts": [
+        "method! :: route :: authority rather than persuading each one #Influencing without authority #Change management #Stakeholder management",
+        "list :: a senior mandate through the national cyber-security agency, with a nodal officer in every department answerable for closing findings #Government stakeholder management #Ownership"
+      ],
+      "tags": [
+        "User adoption",
+        "Change management",
+        "Government stakeholder management",
+        "Influencing without authority"
+      ]
+    },
+    {
+      "id": "ey-benchmark-ahp",
+      "role": "ey",
+      "strength": 6,
+      "src": "site",
+      "text": "Weighted 150+ parameters across 10–11 categories using AHP, and kept every question objective or yes/no so that a manual auditor would score a site the same way the framework did.",
+      "core": "weight :: 150+ parameters across 10–11 categories using AHP",
+      "parts": [
+        "and :: keep :: every question objective or yes/no so that a manual auditor would score a site the same way the framework did #Audit management #Benchmarking"
+      ],
+      "tags": [
+        "Analytic hierarchy process",
+        "Benchmarking",
+        "KPIs",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "ey-immigration",
+      "role": "ey",
+      "strength": 7,
+      "src": "site",
+      "exclusive": [
+        "ey-immigration-change"
+      ],
+      "text": "Redesigned a national immigration services platform across air, land and sea ports of entry (process, screens and testing), consolidating fragmented visa services onto one platform and managing the consultant team.",
+      "core": "redesign :: a national immigration services platform across air, land and sea ports of entry",
+      "parts": [
+        "detail :: process, screens and testing #Business process re-engineering #User experience design #Software testing",
+        "then :: consolidate :: fragmented visa services onto one platform #Systems integration #Service design",
+        "then :: manage :: the consultant team alongside business analysts, developers and designers #Team leadership #People management"
+      ],
+      "tags": [
+        "User experience design",
+        "Business process re-engineering",
+        "Immigration systems",
+        "Public sector"
+      ],
+      "patterns": "OC"
+    },
+    {
+      "id": "ey-immigration-change",
+      "role": "ey",
+      "strength": 7,
+      "src": "site",
+      "exclusive": [
+        "ey-immigration"
+      ],
+      "text": "Won adoption of a common standard across seaports and land ports that had each run to their own long-standing local standard, by demonstration rather than mandate, and trained it into staff who had worked the old way for years.",
+      "core": "win :: adoption of a common standard across seaports and land ports that had each run to their own long-standing local standard",
+      "parts": [
+        "scope! :: by demonstration rather than mandate #Influencing without authority #Change management",
+        "and :: train :: it into staff who had worked the old way for years #Training delivery"
+      ],
+      "facts": [
+        "There was real resistance, and it was won by demonstration rather than mandate."
+      ],
+      "tags": [
+        "Change management",
+        "User adoption",
+        "Immigration systems",
+        "Change leadership"
+      ]
+    },
+    {
+      "id": "ey-citizen-portal",
+      "role": "ey",
+      "strength": 7,
+      "src": "site",
+      "text": "Integrated 20+ government services and data sources into a single citizen view for a national citizen-services portal, on a custom CMS built from scratch.",
+      "core": "integrate :: 20+ government services and data sources",
+      "parts": [
+        "scope! :: into a single citizen view for a national citizen-services portal #GovTech",
+        "outcome :: on a custom CMS built from scratch #Content management systems"
+      ],
+      "tags": [
+        "Systems integration",
+        "API integration",
+        "Web development",
+        "GovTech",
+        "Data integration"
+      ]
+    },
+    {
+      "id": "ey-citizen-portal-rfp",
+      "role": "ey",
+      "strength": 6,
+      "src": "site",
+      "exclusive": [
+        "ey-dpr"
+      ],
+      "text": "Wrote the DPR and RFP for a multi-crore national citizen-services portal and onboarded the vendor, then ran a second RFP for machine translation into 22 Indian languages with human review.",
+      "core": "write|author :: the DPR and RFP for a multi-crore national citizen-services portal",
+      "parts": [
+        "and :: onboard :: the vendor #Vendor management",
+        "then :: run :: a second RFP for machine translation into 22 Indian languages with human review #Localization #Natural language processing #RFP management #AI governance"
+      ],
+      "tags": [
+        "RFP management",
+        "Detailed project report",
+        "Procurement",
+        "Vendor management"
+      ]
+    },
+    {
+      "id": "ey-pmo",
+      "role": "ey",
+      "strength": 6,
+      "src": "resume",
+      "verify": true,
+      "patterns": "OC",
+      "text": "Ran PMO governance: risk logs, issue tracking, vendor performance monitoring, milestone dashboards and executive reporting.",
+      "core": "run :: PMO governance",
+      "parts": [
+        "list! :: risk logs, issue tracking, vendor performance monitoring, milestone dashboards and executive reporting #Risk register #Issue management #Vendor management #Dashboards #Executive reporting"
+      ],
+      "tags": [
+        "PMO",
+        "Project governance",
+        "Risk management",
+        "Status reporting"
+      ]
+    },
+    {
+      "id": "ey-secretaries",
+      "role": "ey",
+      "strength": 6,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Worked directly with Secretary-level officers across several ministries on approvals and scope.",
+      "core": "work :: directly with Secretary-level officers across several ministries on approvals and scope",
+      "parts": [],
+      "tags": [
+        "Executive stakeholder management",
+        "Government stakeholder management",
+        "Scope management",
+        "Decision making"
+      ]
+    },
+    {
+      "id": "ey-claims",
+      "role": "ey",
+      "strength": 9,
+      "src": "site",
+      "text": "Worked at every stage of a national refund-claims platform built on the registry's architecture, from requirements to live operations; it has returned thousands of crores to millions of depositors.",
+      "core": "deliver|take :: a national refund-claims platform built on the registry's architecture from requirements to live operations",
+      "parts": [
+        "outcome :: which has returned thousands of crores to millions of depositors #Large-scale programs #Public sector"
+      ],
+      "tags": [
+        "Digital public infrastructure",
+        "Large-scale programs",
+        "End-to-end delivery",
+        "GovTech",
+        "Public sector"
+      ]
+    },
+    {
+      "id": "ust-credentials",
+      "role": "ust",
+      "strength": 7,
+      "src": "site",
+      "text": "Designed and built an enterprise blockchain platform recording employee skills and qualifications (one-click deployment on Quorum, credentials issued as NFTs) and took it to a unit-wide pilot at a global professional-services firm.",
+      "core": "design and build :: an enterprise blockchain platform recording employee skills and qualifications",
+      "parts": [
+        "detail :: one-click deployment on Quorum, credentials issued as NFTs #Quorum #NFTs #Ethereum",
+        "and :: take :: it to a unit-wide pilot at a global professional-services firm #Phased rollout"
+      ],
+      "tags": [
+        "Blockchain",
+        "Software architecture",
+        "Verifiable credentials",
+        "Product management",
+        "Human resources technology"
+      ]
+    },
+    {
+      "id": "ust-research",
+      "role": "ust",
+      "strength": 6,
+      "src": "site",
+      "text": "Ran the requirement phase with HR, talent acquisition, hiring managers and the verification vendors before designing anything, and about 80% of people joined voluntarily after sessions explaining what a credential on chain actually gave them.",
+      "core": "run :: the requirement phase with HR, talent acquisition, hiring managers and the verification vendors",
+      "parts": [
+        "scope! :: before designing anything #Requirements gathering #Stakeholder management #User research",
+        "coda :: about 80% of people joined voluntarily after sessions explaining what a credential on chain actually gave them #User adoption #Change management"
+      ],
+      "tags": [
+        "Requirements gathering",
+        "User research",
+        "User adoption",
+        "Product discovery"
+      ]
+    },
+    {
+      "id": "ust-descope",
+      "role": "ust",
+      "strength": 4,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Descoped the NFT marketplace deliberately to protect the core platform.",
+      "core": "descope :: the NFT marketplace deliberately to protect the core platform",
+      "parts": [],
+      "tags": [
+        "Prioritization",
+        "Scope management",
+        "Product strategy"
+      ]
+    },
+    {
+      "id": "vc-domains",
+      "role": "valuecoders",
+      "strength": 6,
+      "src": "site",
+      "text": "Built backend and blockchain systems in three regulated areas within a year (a cryptocurrency exchange, a document-management platform and a civil records platform), designing the architecture, the APIs and the performance fixes.",
+      "core": "build|deliver :: backend and blockchain systems in three regulated areas within a year",
+      "parts": [
+        "detail :: a cryptocurrency exchange, a document-management platform and a civil records platform #Cryptocurrency #Document management systems #Real estate",
+        "then :: design :: the architecture, the APIs and the performance fixes #Software architecture #APIs #Performance optimization"
+      ],
+      "tags": [
+        "Blockchain",
+        "Back-end development",
+        "Software development",
+        "Software architecture"
+      ]
+    },
+    {
+      "id": "tcs-chargeback",
+      "role": "tcs",
+      "strength": 8,
+      "src": "site",
+      "text": "Automated a manual card-dispute (chargeback) reconciliation on a UK bank's mainframe, saving about £200,000 a year by the client's own calculation.",
+      "core": "automate :: a manual card-dispute (chargeback) reconciliation on a UK bank's mainframe",
+      "parts": [
+        "outcome! :: saving about £200,000 a year by the client's own calculation #Cost management"
+      ],
+      "tags": [
+        "Process automation",
+        "Payments",
+        "Data reconciliation",
+        "Mainframe",
+        "Batch processing"
+      ],
+      "patterns": "OC"
+    },
+    {
+      "id": "tcs-defects",
+      "role": "tcs",
+      "strength": 6,
+      "src": "site",
+      "text": "Cut reported defects by 40% within six months by reworking the dispute-handling steps, and saved the team 20+ man-hours a week through automated mainframe reporting.",
+      "core": "rework :: the dispute-handling steps",
+      "parts": [
+        "result! :: cut|reduce :: reported defects by 40% within six months #Quality management",
+        "and :: save :: the team 20+ man-hours a week through automated mainframe reporting #Process automation #Mainframe"
+      ],
+      "tags": [
+        "Process improvement",
+        "Payments",
+        "Workflow design",
+        "Quality management"
+      ]
+    },
+    {
+      "id": "tcs-pocs",
+      "role": "tcs",
+      "strength": 6,
+      "src": "site",
+      "text": "Built blockchain proofs of concept on Ethereum and Hyperledger Fabric, two of which reached production for external clients, and set up the company's first in-house blockchain lab.",
+      "core": "build :: blockchain proofs of concept on Ethereum and Hyperledger Fabric",
+      "parts": [
+        "outcome! :: two of which reached production for external clients",
+        "and :: set up :: the company's first in-house blockchain lab #Blockchain #Infrastructure management"
+      ],
+      "tags": [
+        "Blockchain",
+        "Prototyping",
+        "Software development",
+        "Hyperledger Fabric"
+      ],
+      "patterns": "OC"
+    },
+    {
+      "id": "tcs-negotiate",
+      "role": "tcs",
+      "strength": 3,
+      "src": "site",
+      "patterns": "OC",
+      "text": "Negotiated the system-permissions exception the automation depended on with both vendor and client, rather than working around it.",
+      "core": "negotiate :: the system-permissions exception the automation depended on with both vendor and client",
+      "parts": [
+        "scope :: rather than working around it"
+      ],
+      "tags": [
+        "Negotiation",
+        "Vendor management",
+        "Stakeholder management"
+      ]
+    }
+  ],
+  "skills": [
+    "Agile",
+    "Scrum",
+    "hybrid delivery",
+    "project planning",
+    "change control",
+    "risk management",
+    "vendor management",
+    "stakeholder management",
+    "UAT",
+    "RACI",
+    "P&L",
+    "BRD",
+    "SRS",
+    "RFP",
+    "DPR",
+    "workflow design",
+    "AI scope definition",
+    "React",
+    "TypeScript",
+    "MERN stack",
+    "Node.js",
+    "MongoDB",
+    "PostgreSQL",
+    "REST APIs",
+    "AWS",
+    "NIC MeghRaj 2.0",
+    "GitHub Actions CI/CD",
+    "Hyperledger Fabric",
+    "Ethereum",
+    "Quorum",
+    "smart contracts",
+    "Parichay SSO",
+    "Aadhaar eSign",
+    "DSC",
+    "NICSI",
+    "GIGW",
+    "UX4G",
+    "WCAG 2.1 AA",
+    "CERT-In audits",
+    "CERT-In",
+    "STQC",
+    "VAPT",
+    "SAST",
+    "Jira",
+    "Confluence",
+    "MS Project",
+    "Figma",
+    "GitHub",
+    "workflow and data modelling",
+    "Claude for delivery work",
+    "AI delivery lifecycle",
+    "problem framing",
+    "evaluation against human baselines",
+    "golden datasets",
+    "human-in-the-loop guardrails",
+    "AI vendor procurement",
+    "staged rollout",
+    "Claude",
+    "planning and scheduling",
+    "scope and change control",
+    "risk and dependency management",
+    "budgeting and P&L",
+    "steering committees",
+    "status reporting",
+    "escalation",
+    "release management",
+    "VAPT and SAST",
+    "external security audits",
+    "process re-engineering",
+    "GitHub Actions",
+    "AI evaluation",
+    "retrieval-augmented generation",
+    "open models on government GPU infrastructure",
+    "AI product management",
+    "duplicate detection",
+    "document intelligence",
+    "shadow-mode rollout",
+    "requests for quotation"
+  ],
+  "domainPairs": [
+    {
+      "from": "Secretaries and Additional Secretaries",
+      "to": "senior government leadership (Secretaries and Additional Secretaries)",
+      "when": "private"
+    },
+    {
+      "from": "the DPR and RFP",
+      "to": "the detailed project report (DPR) and RFP",
+      "when": "private"
+    }
+  ],
+  "education": [
+    {
+      "degree": "PGDM (Post Graduate Diploma in Management)",
+      "school": "IMT CDL, Ghaziabad",
+      "year": "2023"
+    },
+    {
+      "degree": "B.Tech, Computer Science",
+      "school": "UPTU, Lucknow",
+      "year": "2015"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Scrum Master",
+      "issuer": ""
+    },
+    {
+      "name": "Project Management Certificate",
+      "issuer": "Google"
+    }
+  ],
+  "focusAreas": [
+    {
+      "label": "Digital Transformation",
+      "tags": [
+        "Digital transformation",
+        "Legacy modernization",
+        "GovTech",
+        "Business process re-engineering"
+      ]
+    },
+    {
+      "label": "Government Platforms",
+      "tags": [
+        "Public sector",
+        "GovTech",
+        "Digital public infrastructure",
+        "Government stakeholder management"
+      ]
+    },
+    {
+      "label": "Programme Governance",
+      "tags": [
+        "Project governance",
+        "PMO",
+        "Risk management",
+        "Change control",
+        "Status reporting",
+        "Steering committee"
+      ]
+    },
+    {
+      "label": "Agile Delivery",
+      "tags": [
+        "Agile",
+        "Scrum",
+        "Hybrid delivery",
+        "Sprint planning",
+        "Backlog management"
+      ]
+    },
+    {
+      "label": "Applied AI",
+      "tags": [
+        "Artificial intelligence",
+        "AI governance",
+        "AI product management",
+        "Machine learning",
+        "Generative AI"
+      ]
+    },
+    {
+      "label": "Service Delivery",
+      "tags": [
+        "SLA management",
+        "Service delivery",
+        "Application support",
+        "IT service management",
+        "Incident management"
+      ]
+    },
+    {
+      "label": "Vendor Management",
+      "tags": [
+        "Vendor management",
+        "Multi-vendor management",
+        "Procurement",
+        "Contract management"
+      ]
+    },
+    {
+      "label": "Product Ownership",
+      "tags": [
+        "Product Owner role",
+        "Product management",
+        "Backlog management",
+        "Product roadmap",
+        "User stories"
+      ]
+    },
+    {
+      "label": "P&L and Turnaround",
+      "tags": [
+        "P&L management",
+        "Delivery turnaround",
+        "Commercial management",
+        "Cost management",
+        "Budget management"
+      ]
+    },
+    {
+      "label": "Blockchain",
+      "tags": [
+        "Blockchain",
+        "Hyperledger Fabric",
+        "Ethereum",
+        "Smart contracts",
+        "Verifiable credentials"
+      ]
+    },
+    {
+      "label": "Technical Delivery",
+      "tags": [
+        "Technical program management",
+        "Software development",
+        "Software architecture",
+        "Cloud computing",
+        "DevOps",
+        "APIs"
+      ]
+    }
+  ]
+}

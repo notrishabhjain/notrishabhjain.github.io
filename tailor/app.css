@@ -1,0 +1,93 @@
+/* Tailor's own pieces: the marked-up job description, the resume sheet and the way its panes are filled.
+   Everything general comes from the RJ design system in ../assets/rj (never edit it here: see ../DESIGN.md). */
+.rj-panes{--panes:minmax(290px,.95fr) minmax(400px,1.25fr) minmax(460px,1.5fr)}
+#work:focus{outline:0} /* rj-ok: only the skip link lands here */
+.state{margin-left:auto;max-width:46ch;text-align:right}.state+.rj-nav-tools{margin-left:0}
+.rj-brand .rj-hint{font-weight:400}
+
+/* job description */
+#jdInput{min-height:calc(100dvh - 200px)}
+#jdMeta{margin-bottom:var(--rj-s5)}
+.legend{display:flex;flex-wrap:wrap;gap:var(--rj-s2) var(--rj-s5);margin:0 0 var(--rj-s4);padding:0;list-style:none}.legend li{display:flex;align-items:center;gap:var(--rj-s2)}
+.jd-view{white-space:pre-wrap;line-height:1.65}
+/* the underline carries the meaning as well as the colour: solid, dashed, double, dotted */
+.jd-view mark{padding:0 1px;border-radius:3px;background:none;color:inherit;cursor:pointer}
+.jd-view mark.matched{background:var(--rj-ok-soft)}.jd-view mark:is(.claimed,.related){background:var(--rj-warn-soft)}.jd-view mark.gap{background:var(--rj-bad-soft)}
+.matched{border-bottom:2px solid var(--rj-ok)}:is(.claimed,.related){border-bottom:2px dashed var(--rj-warn)}.gap{border-bottom:4px double var(--rj-bad)}.unk{border-bottom:2px dotted var(--rj-field)}.jd-view mark.soft{border-bottom:1px solid var(--rj-line-strong)}
+.jd-view mark.focus{outline:2px solid var(--rj-text);outline-offset:1px}
+.ul{display:inline-block;width:20px;height:12px;margin-right:var(--rj-s2)}
+
+/* match */
+.sc-n{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px var(--rj-s3)}.sc-n h3{font-size:var(--rj-t-xl);letter-spacing:-.03em}.sc-n span{color:var(--rj-muted)}
+.score.strong h3{color:var(--rj-ok)}.score.good h3{color:var(--rj-accent)}.score.partial h3{color:var(--rj-warn)}.score.limited h3{color:var(--rj-bad)}
+.parts{display:grid;gap:var(--rj-s3);list-style:none;margin:var(--rj-s4) 0;padding:0}.score .rj-hint+.rj-hint{margin-top:var(--rj-s2)}
+.block{margin-top:var(--rj-s8)}.block h3{font-size:var(--rj-t-l);letter-spacing:-.02em}.block h3+.rj-hint{margin:4px 0 var(--rj-s3)}
+.all{margin-top:var(--rj-s8)}.all .rj-seg{margin-bottom:var(--rj-s3)}.all .rj-list{padding-inline:0;background:none}
+.rows>.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;cursor:pointer}.row small{grid-column:1/-1}.row.focus .rj-row-btn{color:var(--rj-accent)}.tier{margin-left:var(--rj-s2);font-size:var(--rj-t-s);color:var(--rj-muted)}
+.w{flex:none;width:44px;height:8px;border-radius:var(--rj-r-pill);background:linear-gradient(90deg,var(--rj-muted) var(--v),var(--rj-surface-2) var(--v))}
+.inbox>li{flex-wrap:wrap;gap:var(--rj-s2)}.inbox>li>b:first-child{flex:1 1 160px}.inbox .cat{width:auto;flex:1 1 140px}
+.alias{display:none;flex:1 1 100%;flex-wrap:wrap;gap:var(--rj-s2)}.aliasing .alias{display:flex}.alias .rj-input{flex:1;min-width:0}.alias .rj-error{order:3;flex:1 1 100%}
+.gap-l{list-style:none;margin:0;padding:0}.gap-l h4{font-size:var(--rj-t-m)}
+.gap-b>*+*{margin-top:var(--rj-s3)}.gap-m{margin-left:calc(-1*var(--rj-s3));gap:4px}
+.gap-d{padding:var(--rj-s3) var(--rj-s4);border-radius:var(--rj-r-m);background:var(--rj-bg);cursor:text}
+:is(.gap-d,.ai-l) ins{padding:1px 2px;border-radius:4px;background:var(--rj-ok-soft);color:var(--rj-ok);font-weight:650;text-decoration:none}
+.kwline{display:none;gap:var(--rj-s2)}.writing .kwline{display:grid}.kwrow{display:flex;gap:var(--rj-s2)}.kwrow .rj-input{flex:1;min-width:0}
+
+/* resume: the sheet looks like the file it becomes, so it keeps the file's typeface and headings */
+.exportbar{display:flex;flex-wrap:wrap;gap:var(--rj-s2);width:100%}.fname{flex:1 1 100%;min-width:0}.fname>span{white-space:nowrap}
+.doc,.checks,.phone-ask{max-width:820px;margin-inline:auto}.phone-ask{margin-bottom:var(--rj-s4)}.phone-ask .rj-field{grid-template-columns:minmax(0,1fr)}.phone-ask .rj-input{min-width:0}.phone-ask .rj-input{flex:1 1 180px;width:auto}.phone-ask .rj-error{order:3;flex:1 1 100%}
+.doc{padding:40px 44px 48px;border-radius:var(--rj-r-s);background:var(--rj-surface);box-shadow:var(--rj-shadow);font:400 15px/1.45 Calibri,Carlito,'Segoe UI',Arial,sans-serif}
+.doc :is(h3,h4,h5){font-family:inherit;letter-spacing:0;font-weight:700}.doc h3{font-size:27px;line-height:1.15}.doc h5{font-size:16px;line-height:1.3}
+.doc h4{margin:20px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--rj-line-strong);font-size:15px;letter-spacing:.06em;text-transform:uppercase} /* rj-ok: as in the exported file */
+.doc p{margin:0 0 4px}.doc :is(.contact,.meta){color:var(--rj-muted)}.doc .role{margin-top:12px}
+.doc ul{list-style:none;margin:4px 0 0;padding:0}
+.doc li.b{position:relative;padding:4px 0 4px 16px;border-radius:var(--rj-r-s)}.doc li.b::before{content:"•";position:absolute;left:4px}
+.doc li.b:hover{background:var(--rj-bg)}.doc li.b:is(.ev,.fresh){background:var(--rj-ok-soft)}.doc li.b.pinned::before{color:var(--rj-accent)}
+.ctl{position:absolute;right:0;bottom:calc(100% - 4px);z-index:3;display:flex;align-items:center;border-radius:var(--rj-r-pill);background:var(--rj-surface);box-shadow:var(--rj-shadow-float);opacity:0;pointer-events:none}
+.doc li.b:is(:hover,:focus-within) .ctl,.ctl.on{opacity:1;pointer-events:auto}.ctl .count{min-width:32px;text-align:center;font-size:var(--rj-t-s);color:var(--rj-muted)}
+.note{margin-left:var(--rj-s2);font-weight:600;color:var(--rj-ok)}.note.is-open{color:var(--rj-warn)}
+.txt[contenteditable="true"]{outline:2px dashed var(--rj-field);outline-offset:2px;background:var(--rj-bg)}
+.kw{box-shadow:inset 0 -1px 0 var(--rj-ok)}
+.addline{margin:var(--rj-s2) 0 0 var(--rj-s4)}.addline .rj-input{border-style:dashed;color:var(--rj-muted)}
+.checks{margin-top:var(--rj-s4)}.checks .rj-list{padding:0;background:none}.checks h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px var(--rj-s3)}.checks h3 .rj-hint{font-weight:400;letter-spacing:0}
+
+/* AI rewrite */
+#aiDlg .rj-field{margin:var(--rj-s5) 0}#aiLink p+p{margin-top:var(--rj-s2)}#aiHost{overflow-wrap:anywhere}.ai-steps{display:grid;gap:var(--rj-s2);margin:0 0 var(--rj-s4);padding-left:var(--rj-s5)}#aiSay h3{font-size:var(--rj-t-l);letter-spacing:-.02em}#aiSay h3+p{margin-top:4px}#aiDlg .rj-fold{margin-top:var(--rj-s2);background:var(--rj-bg)}.ai-bad{padding:0;background:none}
+.ai-gain{font-size:var(--rj-t-l);font-weight:650;letter-spacing:-.02em}.ai-gain+.rj-hint{margin-top:4px}
+.ai-l{display:grid;gap:var(--rj-s3);margin:var(--rj-s5) 0;padding:0;list-style:none}.ai-l>li{padding:var(--rj-s2) var(--rj-s5) var(--rj-s5);border-radius:var(--rj-r-m);background:var(--rj-bg)}
+.ai-l p+p{margin-top:var(--rj-s2)}.ai-l li:not(:has(:checked)) ins{background:none;color:inherit;font-weight:inherit}
+
+/* dialogs */
+.json{margin-top:var(--rj-s5)}#profileJson{min-height:46vh;white-space:pre;tab-size:2}.msg{flex:1 1 240px;align-self:center}
+#libraryBody h3{margin:var(--rj-s6) 0 var(--rj-s2);font-size:var(--rj-t-l)}#libraryBody h3:first-child{margin-top:0}#libraryBody .rj-list{padding:0}.line,.end{margin-top:var(--rj-s3)}
+
+@media (min-width:1101px){#jdPane:has(#editJd:not([hidden])) .rj-pane-head h2{flex-basis:100%}#jdPane:has(#editJd:not([hidden])) .rj-pane-head{column-gap:0}#editJd{margin-right:auto}}
+@media (max-width:1100px){
+  .state{order:4;width:100%;max-width:none;margin:0;text-align:left}.rj-bar .rj-nav-tools{margin-left:auto}
+  #jdInput{min-height:55vh}
+  .doc{padding:var(--rj-s6) var(--rj-s5) var(--rj-s6)}.ctl{position:static;width:max-content;margin:4px 0 0 auto;box-shadow:none;background:none;opacity:1;pointer-events:auto}
+}
+@media (max-width:620px){.rj-nav-tools .rj-btn span,.rj-brand .rj-hint{display:none}}
+
+/* print: only the resume, laid out as the downloaded file */
+#printRoot{display:none}
+@media print{
+  @page{size:A4;margin:0}
+  html,body{height:auto}body.rj{display:block;background:#fff;color:#000} /* rj-ok: paper */
+  body>*:not(#printRoot){display:none!important}
+  #printRoot{display:block;font:400 10pt/1.38 Calibri,Carlito,Arial,sans-serif;color:#000} /* rj-ok: paper */
+  #printRoot :is(h1,h2,h3){font-weight:700;line-height:1.38;letter-spacing:0;text-wrap:wrap}
+  #printRoot .pt{width:100%;border-collapse:collapse}
+  #printRoot .pt td{padding:0}
+  #printRoot .pt-sp{height:13mm}
+  #printRoot td.pt-body{padding:0 15mm}
+  #printRoot h1{margin:0;font-size:17pt}
+  #printRoot .headline{margin:2px 0 0;font-size:10.5pt}
+  #printRoot .contact{margin:3px 0 0;font-size:9.5pt;color:#333} /* rj-ok: paper */
+  #printRoot h2{margin:12pt 0 4pt;padding-bottom:2pt;border-bottom:.6pt solid #888;font-size:10.5pt;letter-spacing:.05em;text-transform:uppercase;break-after:avoid} /* rj-ok: paper */
+  #printRoot p{margin:0 0 3pt}
+  #printRoot h3{margin:8pt 0 0;font-size:10.5pt;break-after:avoid}
+  #printRoot .meta{color:#333;break-after:avoid} /* rj-ok: paper */
+  #printRoot ul{margin:2pt 0 0 14pt;padding:0}
+  #printRoot li{margin:0 0 2pt;break-inside:avoid}
+}

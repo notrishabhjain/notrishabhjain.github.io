@@ -1,0 +1,772 @@
+{
+  "_readme": "Tunable rules for Tailor. Everything the engine weighs, swaps or blocks is here so it can be changed without touching code.",
+  "sectionWeights": {
+    "title": 3.0,
+    "intro": 1.2,
+    "role": 1.2,
+    "resp": 1.5,
+    "req": 2.0,
+    "pref": 1.0,
+    "other": 1.2,
+    "about": 0.15,
+    "benefits": 0
+  },
+  "domainInAbout": 1.0,
+  "categoryFactors": {
+    "soft": 0.45,
+    "role": 0,
+    "degree": 0.6,
+    "cert": 1.0,
+    "domain": 0.85,
+    "tool": 0.85,
+    "stakeholder": 0.95,
+    "leadership": 0.9,
+    "govt": 1.0,
+    "ext": 0.7
+  },
+  "displayGroups": [
+    {
+      "label": "Delivery and governance",
+      "cats": [
+        "method",
+        "delivery"
+      ]
+    },
+    {
+      "label": "Product and analysis",
+      "cats": [
+        "product",
+        "analysis",
+        "design"
+      ]
+    },
+    {
+      "label": "Commercial",
+      "cats": [
+        "commercial"
+      ]
+    },
+    {
+      "label": "Leadership and stakeholders",
+      "cats": [
+        "leadership",
+        "stakeholder"
+      ]
+    },
+    {
+      "label": "Technology",
+      "cats": [
+        "lang",
+        "framework",
+        "engineering",
+        "cloud",
+        "devops",
+        "data",
+        "ai",
+        "blockchain",
+        "security",
+        "enterprise"
+      ]
+    },
+    {
+      "label": "Compliance and standards",
+      "cats": [
+        "compliance"
+      ]
+    },
+    {
+      "label": "Government digital stack",
+      "cats": [
+        "govt"
+      ]
+    },
+    {
+      "label": "Tools",
+      "cats": [
+        "tool"
+      ]
+    },
+    {
+      "label": "Industries",
+      "cats": [
+        "domain"
+      ]
+    }
+  ],
+  "_verbSynonyms": "Swapped automatically in any sentence, so only pairs that stay true and grammatical whatever follows them. Anything context-dependent goes in the achievement's own verb list (ship|deliver).",
+  "verbSynonyms": [
+    [
+      "cut",
+      "reduce"
+    ],
+    [
+      "deliver",
+      "ship"
+    ],
+    [
+      "build",
+      "develop"
+    ],
+    [
+      "author",
+      "write",
+      "draft"
+    ],
+    [
+      "run",
+      "manage"
+    ],
+    [
+      "increase",
+      "raise"
+    ]
+  ],
+  "bannedWords": [
+    "spearhead",
+    "spearheaded",
+    "spearheading",
+    "leverage",
+    "leveraged",
+    "leveraging",
+    "utilize",
+    "utilized",
+    "utilise",
+    "utilised",
+    "utilizing",
+    "synergy",
+    "synergies",
+    "synergize",
+    "seamless",
+    "seamlessly",
+    "robust",
+    "cutting-edge",
+    "best-in-class",
+    "world-class",
+    "results-driven",
+    "passionate",
+    "dynamic",
+    "game-changer",
+    "game-changing",
+    "revolutionized",
+    "revolutionised",
+    "harnessed",
+    "orchestrated",
+    "empowered",
+    "pivotal",
+    "holistic",
+    "paradigm",
+    "tapestry",
+    "delve",
+    "delved",
+    "meticulously",
+    "transformative",
+    "unparalleled",
+    "innovative solutions",
+    "go-getter",
+    "rockstar",
+    "ninja",
+    "thought leader"
+  ],
+  "jdVerbs": [
+    "lead",
+    "drive",
+    "own",
+    "manage",
+    "deliver",
+    "define",
+    "build",
+    "develop",
+    "design",
+    "coordinate",
+    "oversee",
+    "run",
+    "establish",
+    "create",
+    "implement",
+    "deploy",
+    "partner",
+    "collaborate",
+    "work",
+    "support",
+    "ensure",
+    "track",
+    "monitor",
+    "report",
+    "communicate",
+    "present",
+    "negotiate",
+    "plan",
+    "prioritise",
+    "prioritize",
+    "scope",
+    "write",
+    "author",
+    "draft",
+    "analyse",
+    "analyze",
+    "assess",
+    "evaluate",
+    "identify",
+    "mitigate",
+    "resolve",
+    "improve",
+    "optimise",
+    "optimize",
+    "streamline",
+    "automate",
+    "standardise",
+    "standardize",
+    "scale",
+    "launch",
+    "ship",
+    "migrate",
+    "integrate",
+    "transform",
+    "modernise",
+    "modernize",
+    "facilitate",
+    "mentor",
+    "coach",
+    "hire",
+    "grow",
+    "champion",
+    "influence",
+    "align",
+    "secure",
+    "maintain",
+    "govern",
+    "translate",
+    "gather",
+    "document",
+    "test",
+    "validate",
+    "consolidate",
+    "convert",
+    "cut",
+    "reduce",
+    "increase"
+  ],
+  "selection": {
+    "totalBullets": 17,
+    "roleCaps": [
+      5,
+      5,
+      4,
+      2,
+      1,
+      2
+    ],
+    "oldRoleYears": 8,
+    "oldRoleCap": 2,
+    "repeatCredit": 0.25,
+    "relatedCredit": 0.5,
+    "claimedCredit": 0.6,
+    "minGain": 0.15
+  },
+  "bullet": {
+    "idealMin": 100,
+    "idealMax": 205,
+    "hardMax": 270
+  },
+  "keywordRepeatCap": 3,
+  "_notInSkillsSection": "Skills that are true but read as padding or as a project rather than a competency in the skills section. They still count for matching.",
+  "notInSkillsSection": [
+    "Cooperative sector",
+    "Immigration systems",
+    "Right to Information",
+    "Digital transformation",
+    "Leadership",
+    "Governance",
+    "Automation",
+    "Documentation",
+    "Ownership",
+    "Certification schemes",
+    "Design",
+    "Data integration"
+  ],
+  "_scoring": "How the finished resume is scored. Shaped by what vendors document: required skills count most (Workday, Greenhouse), related job titles count (Greenhouse), results are bands, repeating a term adds nothing, and total years are a check, not points (Workday). No vendor publishes its formula, so treat the number as a guide. A named tool, language or standard in a required line weighs more than a general skill such as status reporting, because every candidate has the second. A job title with nothing in common with the profile's scales the whole score down.",
+  "scoring": {
+    "parts": {
+      "required": 50,
+      "preferred": 20,
+      "title": 15,
+      "domain": 15
+    },
+    "proven": 1.0,
+    "provenOld": 0.85,
+    "listed": 0.6,
+    "related": 0.4,
+    "oldYears": 5,
+    "bands": [
+      [
+        75,
+        "Strong"
+      ],
+      [
+        55,
+        "Good"
+      ],
+      [
+        35,
+        "Partial"
+      ],
+      [
+        0,
+        "Limited"
+      ]
+    ],
+    "requiredFloor": 0.5,
+    "shown": 0.75,
+    "unknownShare": 0.35,
+    "failedCheck": 0.93,
+    "strongMaxMissing": 2,
+    "shownListed": 0.9,
+    "namedMust": 1.6,
+    "titleFloor": 0.5
+  },
+  "weave": {
+    "minFit": 2.2,
+    "minFitTechnical": 3.0,
+    "maxLength": 285,
+    "options": 3,
+    "affinity": {
+      "jira": [
+        "sprint-planning",
+        "backlog-management",
+        "scrum",
+        "agile",
+        "issue-management",
+        "risk-management",
+        "status-reporting",
+        "milestone-tracking",
+        "dependency-management",
+        "change-control",
+        "release-management",
+        "agile-ceremonies"
+      ],
+      "asana": [
+        "sprint-planning",
+        "backlog-management",
+        "scrum",
+        "agile",
+        "issue-management",
+        "risk-management",
+        "status-reporting",
+        "milestone-tracking",
+        "dependency-management",
+        "change-control",
+        "release-management",
+        "agile-ceremonies"
+      ],
+      "trello": [
+        "sprint-planning",
+        "backlog-management",
+        "scrum",
+        "agile",
+        "issue-management",
+        "risk-management",
+        "status-reporting",
+        "milestone-tracking",
+        "dependency-management",
+        "change-control",
+        "release-management",
+        "agile-ceremonies"
+      ],
+      "azure-boards": [
+        "sprint-planning",
+        "backlog-management",
+        "scrum",
+        "agile",
+        "issue-management",
+        "risk-management",
+        "status-reporting",
+        "milestone-tracking",
+        "dependency-management",
+        "change-control",
+        "release-management",
+        "agile-ceremonies"
+      ],
+      "microsoft-project": [
+        "sprint-planning",
+        "backlog-management",
+        "scrum",
+        "agile",
+        "issue-management",
+        "risk-management",
+        "status-reporting",
+        "milestone-tracking",
+        "dependency-management",
+        "change-control",
+        "release-management",
+        "agile-ceremonies",
+        "project-planning",
+        "scheduling"
+      ],
+      "smartsheet": [
+        "sprint-planning",
+        "backlog-management",
+        "scrum",
+        "agile",
+        "issue-management",
+        "risk-management",
+        "status-reporting",
+        "milestone-tracking",
+        "dependency-management",
+        "change-control",
+        "release-management",
+        "agile-ceremonies"
+      ],
+      "confluence": [
+        "documentation",
+        "requirements-gathering",
+        "requirements-analysis",
+        "business-requirements-document",
+        "user-stories"
+      ],
+      "miro": [
+        "process-mapping",
+        "prototyping"
+      ],
+      "figma": [
+        "prototyping",
+        "wireframing"
+      ],
+      "sql": [
+        "data-analysis",
+        "data-migration",
+        "dashboards"
+      ],
+      "power-bi": [
+        "dashboards",
+        "data-visualization",
+        "executive-reporting"
+      ],
+      "tableau": [
+        "dashboards",
+        "data-visualization",
+        "executive-reporting"
+      ],
+      "git": [
+        "software-development",
+        "back-end-development",
+        "ci-cd",
+        "code-review"
+      ],
+      "servicenow": [
+        "incident-management",
+        "service-delivery",
+        "sla-management",
+        "application-support"
+      ],
+      "eu-ai-act": [
+        "ai-governance",
+        "human-in-the-loop",
+        "ai-evaluation",
+        "ai-guardrails"
+      ],
+      "iso-42001": [
+        "ai-governance",
+        "human-in-the-loop",
+        "ai-evaluation",
+        "ai-guardrails"
+      ],
+      "nist-ai-rmf": [
+        "ai-governance",
+        "human-in-the-loop",
+        "ai-evaluation",
+        "ai-guardrails"
+      ],
+      "program-management": [
+        "project-management",
+        "agile-ceremonies",
+        "milestone-tracking",
+        "project-governance",
+        "dependency-management",
+        "status-reporting",
+        "delivery-management"
+      ],
+      "technical-program-management": [
+        "project-management",
+        "agile-ceremonies",
+        "milestone-tracking",
+        "project-governance",
+        "dependency-management",
+        "status-reporting",
+        "delivery-management"
+      ],
+      "project-management": [
+        "project-management",
+        "agile-ceremonies",
+        "milestone-tracking",
+        "project-governance",
+        "dependency-management",
+        "status-reporting",
+        "delivery-management"
+      ]
+    }
+  },
+  "_misread": "A skill is dropped when the words around it say it means something else: before = text just ahead of it, after = text just behind it, line = the whole line.",
+  "misread": [
+    {
+      "skill": "Training delivery",
+      "before": "\\b(model|llm|ml|ai|distributed|gpu|pre|post|deep|network)[- ]*$"
+    },
+    {
+      "skill": "Training delivery",
+      "after": "^\\W*(process|code|algorithm|data|run|pipeline|set|job|infrastructure|large|multimodal)"
+    },
+    {
+      "skill": "Training delivery",
+      "after": "^\\W*(large|multimodal|deep|neural|machine|ml|llm|models?)\\b"
+    },
+    {
+      "skill": "Software architecture",
+      "before": "\\b(model|neural|new|transformer|network)[- ]*$"
+    },
+    {
+      "skill": "Systems integration",
+      "before": "\\b(vertical|social)[- ]*$"
+    },
+    {
+      "skill": "Healthcare",
+      "after": "^\\W*(insurance|benefits|coverage|plan)\\b"
+    },
+    {
+      "skill": "Insurance",
+      "before": "\\b(health|medical|dental|life|vision)[- ]*$"
+    },
+    {
+      "skill": "Workflow design",
+      "before": "\\b(data science|ml|machine learning|developer|git)[- ]*$"
+    },
+    {
+      "skill": "Information security",
+      "before": "\\b(legal|privacy|finance|hr|it)\\W+(and\\W+)?$"
+    }
+  ],
+  "_fields": "Professions this profile does not belong to. A title that names one, or three different cues in the text, caps the score: sharing words such as budget or stakeholders does not make it the same job.",
+  "fields": [
+    {
+      "name": "nursing and patient care",
+      "title": "\\b(nurse|nursing|midwife|physician|doctor|surgeon|therapist|pharmacist|paramedic|caregiver|radiographer)\\b",
+      "cues": [
+        "patient care",
+        "bedside",
+        "\\brn\\b",
+        "acls",
+        "\\bbls\\b",
+        "triage",
+        "medication",
+        "acute care",
+        "nursing",
+        "ward\\b",
+        "physicians"
+      ],
+      "cap": 20
+    },
+    {
+      "name": "construction and civil engineering",
+      "title": "\\b(civil|construction|structural|quantity surveyor|site engineer|architect \\(building\\)|mep)\\b",
+      "cues": [
+        "civil engineering",
+        "subcontractors",
+        "\\brcc\\b",
+        "\\bmep\\b",
+        "fidic",
+        "osha",
+        "site safety",
+        "bills? of quantit",
+        "structural drawings",
+        "autocad",
+        "high-rise",
+        "foundation to handover",
+        "concrete",
+        "municipal approvals"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "clinical research and pharma",
+      "title": "\\b(clinical (trial|research|operations|project)|pharmacovigilance|medical (writer|science))\\b",
+      "cues": [
+        "clinical trials?",
+        "\\bgcp\\b",
+        "\\bcro\\b",
+        "investigator",
+        "\\birb\\b",
+        "protocol",
+        "sites? monitoring",
+        "\\bich\\b",
+        "regulatory submission"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "marketing",
+      "title": "\\b(marketing|seo|sem|content strategist|copywriter|brand|social media|growth marketer|demand generation)\\b",
+      "cues": [
+        "paid acquisition",
+        "google ads",
+        "meta ads",
+        "\\bseo\\b",
+        "\\bcac\\b",
+        "\\bltv\\b",
+        "copywriting",
+        "email campaigns",
+        "landing pages",
+        "lead generation",
+        "brand awareness",
+        "influencer"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "sales",
+      "title": "\\b(sales (manager|executive|representative|director|lead)|account executive|business development (executive|representative)|\\bsdr\\b|\\bbdr\\b)\\b",
+      "cues": [
+        "quota",
+        "cold call",
+        "outbound",
+        "pipeline generation",
+        "prospecting",
+        "closing deals",
+        "commission plan",
+        "territory"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "finance and accounting",
+      "title": "\\b(accountant|auditor|controller|financial analyst|tax (manager|analyst|consultant)|bookkeeper|treasury|actuary)\\b",
+      "cues": [
+        "general ledger",
+        "\\bgaap\\b",
+        "\\bifrs\\b",
+        "month[- ]end",
+        "accounts reconciliation",
+        "chartered accountant",
+        "\\bcpa\\b",
+        "tax filing",
+        "statutory audit"
+      ],
+      "cap": 30
+    },
+    {
+      "name": "human resources",
+      "title": "\\b(recruiter|talent acquisition|human resources|hr (manager|business partner|generalist)|payroll)\\b",
+      "cues": [
+        "sourcing candidates",
+        "payroll",
+        "employee relations",
+        "hiring funnel",
+        "onboarding new hires",
+        "applicant tracking"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "law",
+      "title": "\\b(lawyer|attorney|counsel|paralegal|solicitor|advocate)\\b",
+      "cues": [
+        "litigation",
+        "bar admission",
+        "legal research",
+        "drafting pleadings",
+        "\\bjd\\b degree"
+      ],
+      "cap": 25
+    },
+    {
+      "name": "teaching",
+      "title": "\\b(teacher|professor|lecturer|tutor)\\b",
+      "cues": [
+        "lesson plan",
+        "classroom",
+        "curriculum",
+        "students"
+      ],
+      "cap": 25
+    },
+    {
+      "name": "mechanical, electrical and hardware engineering",
+      "title": "\\b(mechanical|electrical|hardware|asic|fpga|rf|embedded|manufacturing) engineer\\b",
+      "cues": [
+        "solidworks",
+        "\\bpcb\\b",
+        "verilog",
+        "cad\\b",
+        "tolerance",
+        "schematic"
+      ],
+      "cap": 30
+    },
+    {
+      "name": "graphic and product design",
+      "title": "\\b((graphic|product|ux|ui|visual|interaction|motion) designer|art director)\\b",
+      "cues": [
+        "design portfolio",
+        "typography",
+        "visual design",
+        "illustration",
+        "design critique"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "hands-on software engineering",
+      "title": "^(?!.*\\b(manager|program(me)?|project|delivery|product owner|scrum|blockchain)\\b).*\\b(engineer|developer|programmer|sre|sde|sdet|devops)\\b",
+      "cues": [
+        "pull requests",
+        "write (clean|tests|production) ",
+        "unit tests",
+        "data structures",
+        "coding interview",
+        "system design interview"
+      ],
+      "cap": 38
+    },
+    {
+      "name": "research and data science",
+      "title": "^(?!.*\\b(manager|program(me)?|project|delivery|product)\\b).*\\b(research scientist|data scientist|scientist|researcher|statistician|quant)\\b",
+      "cues": [
+        "phd",
+        "first-author",
+        "neurips",
+        "\\bicml\\b",
+        "\\bcvpr\\b",
+        "publications",
+        "cuda"
+      ],
+      "cap": 35
+    },
+    {
+      "name": "hospitality and food",
+      "title": "\\b(chef|cook|baker|barista|waiter|waitress|hotel (manager|receptionist)|restaurant (manager|supervisor)|housekeep\\w*|bartender)\\b",
+      "cues": [
+        "kitchen",
+        "menu planning",
+        "food safety",
+        "food cost",
+        "guest experience",
+        "\\bhaccp\\b",
+        "banquet",
+        "front office"
+      ],
+      "cap": 20
+    },
+    {
+      "name": "transport and trades",
+      "title": "\\b(driver|pilot|electrician|plumber|welder|carpenter|mechanic|technician|warehouse (associate|operative|supervisor)|forklift)\\b",
+      "cues": [
+        "driving licen[cs]e",
+        "forklift",
+        "\\bcdl\\b",
+        "wiring",
+        "shift pattern",
+        "hand tools",
+        "loading and unloading"
+      ],
+      "cap": 20
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Command search, working</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../rj/tokens.css"><link rel="stylesheet" href="../../rj/look.css"><link rel="stylesheet" href="../../rj/components.css">
+<script>try{var l=localStorage,h=document.documentElement;if(l.getItem('rj-theme')==='dark')h.setAttribute('data-theme','dark');['colour','text','space'].forEach(function(k){var v=l.getItem('rj-'+k);if(v)h.setAttribute('data-'+k,v)})}catch(e){}</script><script src="../../rj/ui.js" defer></script></head>
+<body class="rj">
+<main class="rj-wrap" style="padding-block:24px"><h1>Lending desk</h1><button class="rj-btn" type="button" data-dialog="cmd"><svg class="rj-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>Search or do something <kbd class="rj-kbd">Ctrl K</kbd></button></main>
+<dialog class="rj-dialog rj-palette" id="cmd" data-hotkey="k" aria-label="Search or do something"><div class="rj-combo"><label class="rj-sr" for="cmd-i">Page or action</label><input class="rj-input" id="cmd-i" placeholder="Page or action" autofocus><ul role="listbox" id="cmd-l" aria-label="Pages and actions" data-none="Nothing of that name"><li role="option" data-href="#lend">Lend a tool <small>Action</small></li><li role="option" data-href="#return">Take a tool back <small>Action</small></li><li role="option" data-href="#members">Members <small>Page</small></li><li role="option" data-href="#repairs">Repairs <small>Page</small></li></ul></div></dialog>
+</body></html>

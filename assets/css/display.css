@@ -1,0 +1,14 @@
+/* The Display button and its panel, for the portfolio and Tailor. The panel is made by assets/js/display.js */
+.display-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--rj-s2);width:auto;padding:0 var(--rj-s3);border-radius:var(--rj-r-pill);font:inherit;font-size:var(--rj-t-s);font-weight:600}
+/* the page stays in sight, so every choice can be seen as it is made */
+.display::backdrop{background:none}
+.display .rj-prefs{--gap:var(--rj-s5)}
+@media (max-width:860px){.display-btn{width:var(--rj-tap);padding:0}.display-btn span{display:none}.display:not(.is-tall){max-height:62dvh}}
+@media print{.display-btn{display:none}}
+/* version 3.2.0 keeps these few in plum, whatever colour is chosen; here they follow it. Remove once the system does the same */
+:root[data-colour] :is(.rj-nav--on-hero:not(.is-past) :is(.rj-brand-mark,.rj-nav-cta),.rj-hero .rj-btn--primary,.rj-foot-panel .rj-btn){color:var(--rj-g6)}
+:root[data-colour] .rj-contact{color:var(--rj-g7)}
+:root[data-colour] .rj-foot-panel .rj-contact .rj-btn{background:color-mix(in srgb,var(--rj-g5) 14%,#fff);color:var(--rj-g6)}
+:root[data-colour] .rj-foot-panel .rj-contact :focus-visible{outline-color:var(--rj-g6)}
+/* larger words reach further into the bright corner of the closing panel, so there it is pushed out of sight */
+@media (min-width:861px){:root:is([data-colour],[data-text="large"],[data-text="xlarge"],[data-space]) .rj-foot-panel.rj-sunset{background-size:150% 150%}}

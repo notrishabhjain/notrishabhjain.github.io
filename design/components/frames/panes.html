@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Panes, working</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../rj/tokens.css"><link rel="stylesheet" href="../../rj/look.css"><link rel="stylesheet" href="../../rj/components.css">
+<script>try{var l=localStorage,h=document.documentElement;if(l.getItem('rj-theme')==='dark')h.setAttribute('data-theme','dark');['colour','text','space'].forEach(function(k){var v=l.getItem('rj-'+k);if(v)h.setAttribute('data-'+k,v)})}catch(e){}</script><script src="../../rj/ui.js" defer></script></head>
+<body class="rj">
+<div class="rj-app"><header class="rj-bar"><h1 class="rj-brand">Lending desk</h1><div class="rj-seg rj-panes-seg" role="tablist" aria-label="Panes"><button type="button" role="tab" id="t-loans" aria-controls="p-loans" aria-selected="true">Loans</button><button type="button" role="tab" id="t-tool" aria-controls="p-tool" aria-selected="false">Tool</button></div></header>
+<main class="rj-panes" style="--panes:320px minmax(0,1fr)"><section class="rj-pane" id="p-loans" aria-labelledby="h-loans"><div class="rj-pane-head"><h2 id="h-loans">Loans</h2></div><div class="rj-pane-body"><ul class="rj-list"><li><div><button type="button" class="rj-row-btn" aria-pressed="true" onclick="RJ.show('p-tool')">Hammer drill</button><small>Due Friday</small></div></li></ul></div></section>
+<section class="rj-pane" id="p-tool" aria-labelledby="h-tool"><div class="rj-pane-head"><h2 id="h-tool">Hammer drill</h2></div><div class="rj-pane-body rj-stack"><div class="rj-card">12 loans, 1 repair</div></div></section></main></div>
+</body></html>

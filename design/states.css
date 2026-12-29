@@ -1,0 +1,76 @@
+/* Made by build-site.mjs from components.css: shows states on the component pages. Not part of the system. */
+@layer rj{
+:where(.rj) :where(a.is-hover){text-decoration-thickness:2px}
+:where(.rj) .is-focus{outline:3px solid var(--rj-accent);outline-offset:3px;border-radius:6px}
+.rj-nav li a.is-hover{color:var(--rj-text);background:var(--rj-surface-2)}
+.rj-js .rj-nav--on-hero:not(.is-past) .rj-icon-btn.is-hover{background:rgba(42,16,36,.4)}
+.rj-js .rj-nav--on-hero:not(.is-past) li a.is-hover,.rj-js .rj-nav--on-hero:not(.is-past) li a[aria-current]{background:rgba(42,16,36,.5);color:#fff}
+.rj-btn.is-hover{background:var(--rj-line)}
+.rj-btn.is-press{transform:scale(.98)}
+.rj-btn--primary.is-hover{background:var(--rj-accent-hover)}
+.rj-btn--quiet.is-hover{background:var(--rj-accent-soft)}
+.rj-btn--danger.is-hover{background:var(--rj-bad);filter:brightness(.92)}
+.rj-icon-btn.is-hover{background:var(--rj-surface-2)}
+a.rj-chip.is-hover{text-decoration:underline}
+.rj-hero .rj-btn.is-hover{background:rgba(58,20,48,.62)}
+.rj-hero .rj-btn--primary.is-hover{background:#FCE9F2}
+.rj-hero .is-focus{outline-color:#fff}
+.rj-crumb a.is-hover{text-decoration:underline}
+a.rj-card.is-hover{box-shadow:var(--rj-shadow),inset 0 0 0 2px var(--rj-hue,var(--rj-accent))}
+a.rj-tile.is-hover{transform:scale(1.02)}
+.rj-seg button.is-hover{color:var(--rj-text)}
+.rj-seg button.is-focus{outline-offset:-3px;border-radius:24px}
+.rj-input.is-focus{outline-offset:1px;border-radius:var(--rj-r-m)}
+.rj-pop [role^="menuitem"]:is(.is-hover,.is-focus){background:var(--rj-surface-2)}
+.rj-pop [role^="menuitem"].is-focus{outline-offset:-3px;border-radius:var(--rj-r-m)}
+.rj-side a.is-hover{background:var(--rj-surface-2);color:var(--rj-text)}
+.rj-links a.is-hover{color:var(--rj-accent)}
+.rj-links a.is-focus{outline-offset:-3px}
+.rj-pages a.is-hover{background:var(--rj-surface-2)}
+.rj-switch input.is-focus{border-radius:var(--rj-r-pill)}
+.rj-combo [role="option"].is-hover,.rj-combo [role="option"].is-on{background:var(--rj-surface-2)}
+.rj-affix:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:1px}
+.rj-affix .rj-input.is-focus{outline:0}
+.rj-drop:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-pick:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-go.is-hover{text-decoration:underline}
+a.rj-item.is-hover{box-shadow:var(--rj-shadow),inset 0 0 0 2px var(--rj-hue,var(--rj-accent))}
+.rj-map-links a.is-hover{text-decoration:underline}
+.rj-scale>button.is-hover{filter:brightness(.9)}
+.rj-diagram-body.is-focus{outline-offset:-3px}
+.rj-icon-btn[data-deck].is-hover{background:var(--rj-line)}
+.rj-contact a.is-hover{text-decoration:underline}
+.rj-foot-panel .rj-contact .is-focus{outline-color:#8A2459}
+.rj-composer:has(.is-focus){box-shadow:inset 0 0 0 3px var(--rj-accent)}
+.rj-composer textarea.is-focus{outline:0}
+.rj-rows a.is-focus,.rj-rows button.is-focus{outline-offset:4px}
+.rj-dock a.is-focus{outline-offset:-3px;border-radius:28px}
+.rj-foot-panel .is-focus{outline-color:#fff}
+.rj-splitter>[role="separator"].is-hover::before{background:var(--rj-accent)}
+.rj-link.is-hover{text-decoration:underline}
+.rj-options label:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:-3px}
+.rj-mega-cols a.is-hover{color:var(--rj-accent)}
+.rj-toc a.is-hover{color:var(--rj-text)}
+.rj-subnav a.is-hover{color:var(--rj-text)}
+.rj-subnav a.is-focus{outline-offset:-4px}
+.rj-tasks li:has(a).is-hover{background:var(--rj-surface-2)}
+.rj-tasks a.is-focus{outline:0}
+.rj-tasks li:has(a.is-focus){outline:3px solid var(--rj-accent);outline-offset:-3px;border-radius:var(--rj-r-xl)}
+.rj-tree [role="treeitem"]>span.is-hover{background:var(--rj-surface-2)}
+.rj-tree [role="treeitem"].is-focus{outline:0}
+.rj-tree [role="treeitem"].is-focus>span{outline:3px solid var(--rj-accent);outline-offset:-3px}
+.rj-letters a.is-hover{background:var(--rj-accent-soft)}
+.rj-cal td button.is-hover{background:var(--rj-surface-2)}
+.rj-cal td button.is-focus{outline-offset:-2px;border-radius:50%}
+.rj-cal td :is([aria-pressed="true"],button.is-focus,.is-today){border-radius:14px}
+.rj-slots label:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-dual input.is-focus{outline:0}
+.rj-dual input.is-focus::-webkit-slider-thumb{outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-dual input.is-focus::-moz-range-thumb{outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-stars label:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:-3px;border-radius:var(--rj-r-s)}
+.rj-photo label:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-editor:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:1px}
+.rj-swatches label:has(.is-focus){outline:3px solid var(--rj-accent);outline-offset:3px}
+.rj-news.is-hover :is(h2,h3,h4) a{color:var(--rj-accent)}
+.rj-docs li.is-hover a{text-decoration:underline}
+}

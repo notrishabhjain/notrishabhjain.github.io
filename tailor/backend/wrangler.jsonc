@@ -1,0 +1,14 @@
+{
+  "name": "tailor-ai",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public" },
+  // one small database, which holds the encrypted key, the settings and today's count
+  "durable_objects": { "bindings": [{ "name": "VAULT", "class_name": "Vault" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Vault"] }],
+  "vars": {
+    // the only website that may ask for a rewrite
+    "SITE": "https://itsrj.in",
+    "NVIDIA_API": "https://integrate.api.nvidia.com/v1"
+  }
+}

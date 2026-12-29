@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tailor AI dashboard</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<script src="theme.js"></script>
+<!-- the RJ design system, from the site this backend belongs to -->
+<link rel="stylesheet" href="https://itsrj.in/assets/rj/tokens.css">
+<link rel="stylesheet" href="https://itsrj.in/assets/rj/components.css">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="rj">
+<header class="rj-bar"><h1><span class="rj-brand">Tailor AI<span class="rj-hint">dashboard</span></span></h1>
+  <nav class="rj-nav-tools" aria-label="Dashboard"><a class="rj-btn rj-btn--quiet rj-btn--small" href="https://itsrj.in/tailor/">Tailor</a><button type="button" class="rj-btn rj-btn--quiet rj-btn--small" id="signOut" hidden>Sign out</button></nav></header>
+<main id="main" tabindex="-1">
+  <p class="rj-wait" id="loading" role="status">Loading…</p>
+
+  <form class="rj-card" id="signIn" novalidate hidden>
+    <h2>Sign in</h2>
+    <input class="rj-sr" type="text" name="username" autocomplete="username" value="Tailor AI dashboard" tabindex="-1" aria-hidden="true" readonly>
+    <div class="rj-field"><label for="password">Dashboard password</label><p class="rj-hint" id="passwordHint">The one you made up when you put this online. It is not your NVIDIA key.</p>
+      <input class="rj-input" id="password" type="password" autocomplete="current-password" aria-describedby="passwordHint"></div>
+    <button class="rj-btn rj-btn--primary">Sign in</button>
+  </form>
+
+  <div id="board" hidden>
+    <section class="now" aria-live="polite"><h2 id="nowTitle"></h2><p id="nowText"></p>
+      <p id="nowGo"><button type="button" class="rj-btn rj-btn--primary" id="connect">Connect Tailor on this device</button> <button type="button" class="rj-btn rj-btn--quiet" id="copyLink">Copy link for another device</button></p></section>
+
+    <section class="rj-card" aria-labelledby="keyTitle">
+      <div class="rj-row rj-row--ends"><h3 id="keyTitle">NVIDIA key</h3><span id="keyStatus"></span></div>
+      <p id="keyText"></p>
+      <form id="keyForm" novalidate>
+        <div class="rj-field"><label for="key" id="keyLabel">Your key</label><p class="rj-hint" id="keyHint">Starts with nvapi-. Create one at <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener noreferrer">build.nvidia.com</a>. It is stored encrypted here and never shown again.</p>
+          <input class="rj-input" id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="keyHint"></div>
+        <div class="rj-row"><button class="rj-btn rj-btn--primary" id="keySave">Check and save</button><button type="button" class="rj-btn rj-btn--quiet" id="keyCancel" hidden>Cancel</button></div>
+      </form>
+      <div class="rj-row" id="keyActs" hidden><button type="button" class="rj-btn" id="keyReplace">Replace key</button><button type="button" class="rj-btn rj-btn--quiet" id="keyRemove">Remove key</button></div>
+    </section>
+
+    <section class="rj-card" id="modelCard" aria-labelledby="modelTitle" hidden>
+      <h3 id="modelTitle">Model</h3>
+      <form id="modelForm" novalidate><div class="rj-field"><label for="model">The model that writes</label><p class="rj-hint" id="modelHint">Recommended ones come first. A model is tried before it is saved.</p>
+        <select class="rj-input" id="model" aria-describedby="modelHint"></select></div>
+        <button class="rj-btn" id="modelSave">Check and use this model</button></form>
+    </section>
+
+    <section class="rj-card" id="useCard" aria-labelledby="useTitle" hidden>
+      <h3 id="useTitle">Daily limit</h3>
+      <div class="rj-meter" id="meter"><span>Used today</span><i></i><b></b></div>
+      <form id="limitForm" novalidate><div class="rj-field"><label for="limit">Rewrites allowed each day</label><input class="rj-input" id="limit" type="number" inputmode="numeric" min="1" max="500"></div><button class="rj-btn">Save limit</button></form>
+      <p class="rj-hint" id="last"></p>
+    </section>
+
+    <section class="rj-card" id="devCard" aria-labelledby="devTitle" hidden>
+      <h3 id="devTitle">Connected devices</h3>
+      <p class="rj-hint" id="devText"></p><ul class="rj-list" id="devices"></ul>
+    </section>
+  </div>
+</main>
+<div class="rj-toast" id="toast" role="status"></div>
+<script src="dashboard.js" type="module"></script>
+</body>
+</html>

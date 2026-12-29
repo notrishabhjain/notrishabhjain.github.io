@@ -1,0 +1,8 @@
+/* Only what this one page needs on top of the RJ design system. */
+main{max-width:640px;margin-inline:auto;padding:24px 16px 64px}main:focus{outline:0} /* rj-ok: only the script puts focus on main */
+#board{display:grid;gap:16px}
+.now{padding:16px 8px 8px}.now h2{font-size:var(--rj-t-2xl,2rem)}.now p{margin-top:8px}#nowGo{margin-top:20px}
+.rj-card>*+*{margin-top:12px}.rj-card h3{font-size:var(--rj-t-l)}
+form{display:grid;gap:16px;justify-items:start}form .rj-field{width:100%}#limitForm .rj-field{max-width:260px}
+#devices{padding:0;background:none}.rj-card .rj-list{padding-inline:0;background:none}
+[hidden]{display:none!important}

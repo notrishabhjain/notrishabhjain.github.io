@@ -1,0 +1,60 @@
+name: Deploy site
+
+# The site is static HTML, CSS and one small script with no build step: a
+# homepage plus a page per case study under work/. This workflow only publishes
+# the repository as-is, so Pages can stay on its "GitHub Actions" source without
+# anyone changing a repository setting. Note that it uploads the WHOLE
+# repository, so anything committed here becomes publicly fetchable. The one
+# exception is tailor/backend, which runs on Cloudflare and not on this site.
+#
+# The blog is the one part that is made here. The posts live in a private
+# repository; tools/build-blog.mjs turns the published ones into pages. Drafts
+# must never reach the uploaded folder or this log, which are both public, so
+# the posts are cloned outside the workspace and nothing about them is printed.
+# Without the BLOG_TOKEN secret the blog page is published without posts. With a
+# token that no longer works the run stops, and the site stays as it was.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: 22 }
+      - run: rm -rf tailor/backend
+      - name: Make the blog pages
+        env:
+          BLOG_TOKEN: ${{ secrets.BLOG_TOKEN }}
+        run: |
+          posts="$RUNNER_TEMP/posts"
+          if [ -z "$BLOG_TOKEN" ]; then
+            echo "No BLOG_TOKEN secret: publishing the blog without posts."; mkdir -p "$posts"
+          elif ! git clone -q --depth 1 "https://x-access-token:$BLOG_TOKEN@github.com/${{ github.repository_owner }}/blog.git" "$posts" 2>/dev/null; then
+            echo "::error::The posts could not be fetched. BLOG_TOKEN may have expired. The live site has not changed."; exit 1
+          fi
+          node tools/build-blog.mjs "$posts" 2>/dev/null || { echo "::error::The blog could not be built. The live site has not changed."; exit 1; }
+          [ -z "$BLOG_TOKEN" ] || PRIVATE_NAMES="$posts/private-names.json" node tools/scan-confidential.mjs >/dev/null 2>&1 || { echo "::error::The confidentiality check failed. The live site has not changed."; exit 1; }
+      - name: Leave out what visitors do not need
+        run: rm -r tools tailor/tests tailor/tools tailor/README.md README.md DESIGN.md
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
